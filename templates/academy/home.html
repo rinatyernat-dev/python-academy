@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block title %}Python Academy — Python үйрену{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">БІРІНШІ ҚАДАМНАН НАҚТЫ ЖОБАҒА ДЕЙІН</span>
+    <h1>Python тілін <span>нөлден</span> бастап үйрен!</h1>
+    <p>Қазақ тіліндегі сабақтар, видео, тест, код редакторы және интерактивті ойындар бір платформада.</p>
+    <div class="hero-actions"><a class="button button-primary" href="#lessons">Сабақты бастау</a><a class="button button-secondary" href="{% url 'code_editor' %}">Код жазып көру</a></div>
+  </div>
+  <div class="hero-art"><div class="code-window"><div class="window-dots"><i></i><i></i><i></i></div><pre><span class="code-purple">name</span> = <span class="code-green">"Python әлемі"</span>
+<span class="code-blue">print</span>(<span class="code-green">"Сәлем, "</span> + name)
+
+<span class="code-muted"># Бәрі бір қадамнан басталады</span></pre><div class="code-output">▶ Сәлем, Python әлемі</div></div><div class="floating-chip">🐍 Python</div></div>
+</section>
+<section class="section-heading" id="lessons"><div><span class="eyebrow">ОҚУ БАҒДАРЛАМАСЫ</span><h2>Python сабақтары</h2><p>Ретімен оқы. Әр тақырыптан кейін тест тапсыр.</p></div><span class="count-pill">{{ topics|length }} тақырып</span></section>
+<div class="topic-grid">
+  {% for topic in topics %}
+  <a class="topic-card" href="{% url 'topic_detail' topic.slug %}">
+    <div class="topic-number">{{ forloop.counter|stringformat:"02d" }}</div>
+    <h3>{{ topic.title }}</h3><p>{{ topic.description }}</p>
+    <span class="card-link">Сабақты ашу <b>→</b></span>
+  </a>
+  {% empty %}
+  <div class="empty-state">Әзірге сабақ жоқ. Алдымен `python manage.py seed_topics` командасын орында.</div>
+  {% endfor %}
+</div>
+<section class="feature-strip"><div><strong>22</strong><span>оқу тақырыбы</span></div><div><strong>20+</strong><span>әр тақырыпқа тест сұрағы</span></div><div><strong>3D</strong><span>интерактивті ойын</span></div><div><strong>AI</strong><span>жеке көмекші мұғалім</span></div></section>
+{% endblock %}

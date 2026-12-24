@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+{% block title %}Оқушылар рейтингі — Python Academy{% endblock %}
+{% block content %}
+<section class="lesson-header"><span class="eyebrow">ҮЗДІК ОҚУШЫЛАР</span><h1>Оқушылар рейтингі</h1><p>Тесттерден жинаған ұпайы мен аяқтаған сабақ саны бойынша.</p></section>
+<div class="panel"><div class="attempt-row"><strong>Оқушы</strong><strong>Ұпай</strong><strong>Сабақ</strong></div>
+{% for learner in learners %}<div class="attempt-row"><span>{% if forloop.counter == 1 %}🥇{% elif forloop.counter == 2 %}🥈{% elif forloop.counter == 3 %}🥉{% else %}{{ forloop.counter }}.{% endif %} {{ learner.first_name|default:learner.username }}</span><strong>{{ learner.total_score }}</strong><small>{{ learner.completed_count }}</small></div>{% empty %}<p>Әзірге тіркелген оқушы жоқ.</p>{% endfor %}</div>
+{% endblock %}

@@ -1,0 +1,4446 @@
+{
+  "python-kirispe": [
+    {
+      "order": 1,
+      "text": "Python дегеніміз не?",
+      "choice_a": "Бағдарламалау тілі",
+      "choice_b": "Мәтіндік редактор",
+      "choice_c": "Операциялық жүйе",
+      "choice_d": "Компьютердің бөлшегі",
+      "correct_answer": "A",
+      "explanation": "Python — бағдарлама жазуға арналған жоғары деңгейлі тіл."
+    },
+    {
+      "order": 2,
+      "text": "Python кодын орындауға жауап беретін бағдарлама қалай аталады?",
+      "choice_a": "Браузер",
+      "choice_b": "Интерпретатор",
+      "choice_c": "Архиватор",
+      "choice_d": "Драйвер",
+      "correct_answer": "B",
+      "explanation": "Интерпретатор Python кодын оқып, орындайды."
+    },
+    {
+      "order": 3,
+      "text": "Python файлының әдеттегі кеңейтімі қандай?",
+      "choice_a": ".html",
+      "choice_b": ".jpg",
+      "choice_c": ".py",
+      "choice_d": ".mp3",
+      "correct_answer": "C",
+      "explanation": "Python бағдарламалары көбіне .py кеңейтімімен сақталады."
+    },
+    {
+      "order": 4,
+      "text": "Python тілінде экранға мәтін шығаратын ең қарапайым функция қайсы?",
+      "choice_a": "show()",
+      "choice_b": "write_screen()",
+      "choice_c": "echo_text()",
+      "choice_d": "print()",
+      "correct_answer": "D",
+      "explanation": "print() функциясы мәнді экранға шығарады."
+    },
+    {
+      "order": 5,
+      "text": "Python тіліндегі түсіндірме (комментарий) қандай таңбадан басталады?",
+      "choice_a": "#",
+      "choice_b": "//",
+      "choice_c": "<!--",
+      "choice_d": "**",
+      "correct_answer": "A",
+      "explanation": "# таңбасынан кейінгі жол бөлігі комментарий болып саналады."
+    },
+    {
+      "order": 6,
+      "text": "Python кодын орындамас бұрын файлды сақтау үшін қандай кеңейтім қолданған дұрыс?",
+      "choice_a": ".docx",
+      "choice_b": ".py",
+      "choice_c": ".png",
+      "choice_d": ".zip",
+      "correct_answer": "B",
+      "explanation": "Бастапқы Python коды .py файлында сақталады."
+    },
+    {
+      "order": 7,
+      "text": "Python тілінің синтаксисі нені білдіреді?",
+      "choice_a": "Компьютердің бағасын",
+      "choice_b": "Интернет жылдамдығын",
+      "choice_c": "Кодты жазу ережелерін",
+      "choice_d": "Экран өлшемін",
+      "correct_answer": "C",
+      "explanation": "Синтаксис — командалар мен өрнектерді дұрыс жазу қағидалары."
+    },
+    {
+      "order": 8,
+      "text": "Python айнымалы атауы неден бастала алады?",
+      "choice_a": "Саннан міндетті түрде",
+      "choice_b": "Бос орыннан",
+      "choice_c": "Нүктеден",
+      "choice_d": "Әріптен немесе астын сызу таңбасынан",
+      "correct_answer": "D",
+      "explanation": "Атау әріптен немесе _ таңбасынан басталуы мүмкін."
+    },
+    {
+      "order": 9,
+      "text": "Python регистрді ажырата ма?",
+      "choice_a": "Иә, A мен a әртүрлі",
+      "choice_b": "Жоқ, бәрін бірдей санайды",
+      "choice_c": "Тек сандарда ажыратады",
+      "choice_d": "Тек файл атауында",
+      "correct_answer": "A",
+      "explanation": "Python регистрге сезімтал: name және Name — бөлек атаулар."
+    },
+    {
+      "order": 10,
+      "text": "Python-да бірнеше команданы бір файлға жазуға бола ма?",
+      "choice_a": "Жоқ, бір файлда бір-ақ команда болады",
+      "choice_b": "Иә, командалар ретімен орындалады",
+      "choice_c": "Тек 2 командаға болады",
+      "choice_d": "Тек комментарий жазылады",
+      "correct_answer": "B",
+      "explanation": "Бағдарламада бірнеше нұсқау бірінен кейін бірі орындала алады."
+    },
+    {
+      "order": 11,
+      "text": "Мына код не шығарады?  print('Salem')",
+      "choice_a": "'Salem' деген код қатесі",
+      "choice_b": "print",
+      "choice_c": "Salem",
+      "choice_d": "Ештеңе шығармайды",
+      "correct_answer": "C",
+      "explanation": "print() жақша ішіндегі мәтінді шығарады."
+    },
+    {
+      "order": 12,
+      "text": "Python-да мәтін әдетте қалай жазылады?",
+      "choice_a": "Тек бұрышты жақшада",
+      "choice_b": "Тек # таңбасынан кейін",
+      "choice_c": "Тырнақшасыз және бос орынмен",
+      "choice_d": "Тырнақша ішінде",
+      "correct_answer": "D",
+      "explanation": "Мәтіндік жол бір немесе қос тырнақшаға алынады."
+    },
+    {
+      "order": 13,
+      "text": "Python-ды үйренудің дұрыс алғашқы қадамы қайсы?",
+      "choice_a": "Қарапайым код жазып, іске қосу",
+      "choice_b": "Бірден операциялық жүйе жасау",
+      "choice_c": "Компьютерді бөлшектеу",
+      "choice_d": "Барлық кітапхананы орнату",
+      "correct_answer": "A",
+      "explanation": "Алғашқы шағын бағдарламалар негізгі ұғымдарды түсінуге көмектеседі."
+    },
+    {
+      "order": 14,
+      "text": "Python көбіне қандай мақсаттарда қолданылады?",
+      "choice_a": "Тек сурет салуға",
+      "choice_b": "Веб, деректер, автоматтандыру және AI",
+      "choice_c": "Тек мәтін теруге",
+      "choice_d": "Тек компьютер қосуға",
+      "correct_answer": "B",
+      "explanation": "Python қолданылу аясы кең тіл."
+    },
+    {
+      "order": 15,
+      "text": "Мына кодта қай жол комментарий?  x = 3  # сан",
+      "choice_a": "x = 3",
+      "choice_b": "x",
+      "choice_c": "# сан",
+      "choice_d": "= 3",
+      "correct_answer": "C",
+      "explanation": "# таңбасынан кейінгі бөлік түсіндірме ретінде қаралады."
+    },
+    {
+      "order": 16,
+      "text": "Python-да бос орындар мен шегіністер не үшін маңызды?",
+      "choice_a": "Тек мәтінді бояу үшін",
+      "choice_b": "Интернетке қосу үшін",
+      "choice_c": "Файлды сығу үшін",
+      "choice_d": "Код блоктарының құрылымын көрсету үшін",
+      "correct_answer": "D",
+      "explanation": "Python блоктарды шегініс арқылы ажыратады."
+    },
+    {
+      "order": 17,
+      "text": "Мына өрнектің нәтижесі қандай?  print(2 + 3)",
+      "choice_a": "5",
+      "choice_b": "23",
+      "choice_c": "2 + 3",
+      "choice_d": "Қате",
+      "correct_answer": "A",
+      "explanation": "2 мен 3 қосылып, 5 саны экранға шығады."
+    },
+    {
+      "order": 18,
+      "text": "Python-ның ресми сайтының домені қайсы?",
+      "choice_a": "python.jpg",
+      "choice_b": "python.org",
+      "choice_c": "python.exe.org.kz",
+      "choice_d": "pythons-only.invalid",
+      "correct_answer": "B",
+      "explanation": "Python жобасының ресми сайты — python.org."
+    },
+    {
+      "order": 19,
+      "text": "Бағдарламаны түзетіп, қайта іске қосу нені үйретеді?",
+      "choice_a": "Компьютерді жылдамдатуды",
+      "choice_b": "Мониторды жөндеуді",
+      "choice_c": "Қателерді табу және шешу дағдысын",
+      "choice_d": "Файлды жоюды",
+      "correct_answer": "C",
+      "explanation": "Қателерді түзету бағдарламалаудың қалыпты бөлігі."
+    },
+    {
+      "order": 20,
+      "text": "Python командасы орындалғанда нәтиже қайда көрінуі мүмкін?",
+      "choice_a": "Тек принтерде",
+      "choice_b": "Тек BIOS ішінде",
+      "choice_c": "Тек пернетақтада",
+      "choice_d": "Консольде немесе бағдарлама интерфейсінде",
+      "correct_answer": "D",
+      "explanation": "print() нәтижесі әдетте терминал/консольде көрінеді."
+    }
+  ],
+  "print": [
+    {
+      "order": 1,
+      "text": "print() функциясының негізгі қызметі қандай?",
+      "choice_a": "Мәнді экранға шығару",
+      "choice_b": "Пернетақтадан оқу",
+      "choice_c": "Файлды жою",
+      "choice_d": "Цикл құру",
+      "correct_answer": "A",
+      "explanation": "print() берілген мәндерді стандартты шығысқа шығарады."
+    },
+    {
+      "order": 2,
+      "text": "print('Сәлем') нәтижесі қандай?",
+      "choice_a": "'print'",
+      "choice_b": "Сәлем",
+      "choice_c": "Сәлем деген айнымалы",
+      "choice_d": "Ештеңе",
+      "correct_answer": "B",
+      "explanation": "Жақша ішіндегі жол экранға көрсетіледі."
+    },
+    {
+      "order": 3,
+      "text": "print(4, 5) әдетте нені шығарады?",
+      "choice_a": "45",
+      "choice_b": "4+5",
+      "choice_c": "4 5",
+      "choice_d": "Қате",
+      "correct_answer": "C",
+      "explanation": "Бірнеше аргументтің арасына әдепкіде бос орын қойылады."
+    },
+    {
+      "order": 4,
+      "text": "print() функциясындағы sep параметрі не істейді?",
+      "choice_a": "Жол соңын жояды",
+      "choice_b": "Сандарды көбейтеді",
+      "choice_c": "Экранды тазартады",
+      "choice_d": "Аргументтердің арасындағы бөлгішті өзгертеді",
+      "correct_answer": "D",
+      "explanation": "sep бірнеше мәннің арасындағы таңбаны анықтайды."
+    },
+    {
+      "order": 5,
+      "text": "print('A', 'B', sep='-') нәтижесі қандай?",
+      "choice_a": "A-B",
+      "choice_b": "A B",
+      "choice_c": "AB",
+      "choice_d": "A, B",
+      "correct_answer": "A",
+      "explanation": "sep='-' болғандықтан екі мәннің арасына дефис қойылады."
+    },
+    {
+      "order": 6,
+      "text": "print() функциясындағы end параметрі не үшін керек?",
+      "choice_a": "Мәтінді бас әріпке айналдыру",
+      "choice_b": "Шығарудан кейінгі аяқтау таңбасын өзгерту",
+      "choice_c": "Санды дөңгелектеу",
+      "choice_d": "Айнымалы құру",
+      "correct_answer": "B",
+      "explanation": "end әдепкі жаңа жол таңбасын басқа мәнге ауыстырады."
+    },
+    {
+      "order": 7,
+      "text": "print('Сәлем', end='!') нәтижесі қалай аяқталады?",
+      "choice_a": "Үтірмен",
+      "choice_b": "Нүктелі үтірмен",
+      "choice_c": "Леп белгісімен",
+      "choice_d": "Жаңа жолмен міндетті түрде",
+      "correct_answer": "C",
+      "explanation": "end='!' болса, шығарудан кейін ! қосылады."
+    },
+    {
+      "order": 8,
+      "text": "Мәтінді print() ішінде қос тырнақшамен жазуға бола ма?",
+      "choice_a": "Жоқ, тек бір тырнақша болады",
+      "choice_b": "Тек сан үшін болады",
+      "choice_c": "Тек комментарий ішінде",
+      "choice_d": "Иә",
+      "correct_answer": "D",
+      "explanation": "Python жолдары бір немесе қос тырнақшамен жазылады."
+    },
+    {
+      "order": 9,
+      "text": "print(2 + 3) не шығарады?",
+      "choice_a": "5",
+      "choice_b": "23",
+      "choice_c": "2 + 3",
+      "choice_d": "'5' мәтіні міндетті түрде",
+      "correct_answer": "A",
+      "explanation": "Қосу өрнегі алдымен есептеліп, нәтижесі шығарылады."
+    },
+    {
+      "order": 10,
+      "text": "print('2' + '3') не шығарады?",
+      "choice_a": "5",
+      "choice_b": "23",
+      "choice_c": "Қате",
+      "choice_d": "2 3",
+      "correct_answer": "B",
+      "explanation": "Екі жол қосылғанда олар біріктіріледі."
+    },
+    {
+      "order": 11,
+      "text": "Бір print() шақыруында бірнеше мән беруге бола ма?",
+      "choice_a": "Жоқ",
+      "choice_b": "Тек екі мән",
+      "choice_c": "Иә",
+      "choice_d": "Тек бір сан",
+      "correct_answer": "C",
+      "explanation": "print() бірнеше аргумент қабылдай алады."
+    },
+    {
+      "order": 12,
+      "text": "print(10, 20, 30, sep=', ') нәтижесі қандай?",
+      "choice_a": "10 20 30",
+      "choice_b": "102030",
+      "choice_c": "10,20,30, ",
+      "choice_d": "10, 20, 30",
+      "correct_answer": "D",
+      "explanation": "sep=', ' әр аргументтің арасына үтір мен бос орын қояды."
+    },
+    {
+      "order": 13,
+      "text": "Мына код не шығарады? print('A'); print('B')",
+      "choice_a": "A және келесі жолда B",
+      "choice_b": "AB бір жолда",
+      "choice_c": "Тек A",
+      "choice_d": "Қате",
+      "correct_answer": "A",
+      "explanation": "Әр print() әдепкіде жаңа жолға шығарады."
+    },
+    {
+      "order": 14,
+      "text": "print('Алма', 'Алмұрт', end='.') нәтижесі қандай?",
+      "choice_a": "Алма. Алмұрт",
+      "choice_b": "Алма Алмұрт.",
+      "choice_c": "АлмаАлмұрт",
+      "choice_d": "Алма, Алмұрт.",
+      "correct_answer": "B",
+      "explanation": "Әдепкі бөлгіш — бос орын, соңында нүкте қосылады."
+    },
+    {
+      "order": 15,
+      "text": "print(True) не көрсетеді?",
+      "choice_a": "1",
+      "choice_b": "Иә",
+      "choice_c": "True",
+      "choice_d": "'True' тырнақшаларымен",
+      "correct_answer": "C",
+      "explanation": "Логикалық True мәні осылай көрінеді."
+    },
+    {
+      "order": 16,
+      "text": "print('Баға:', 95) нәтижесі қандай?",
+      "choice_a": "Баға:95 міндетті түрде",
+      "choice_b": "95 Баға:",
+      "choice_c": "Қате",
+      "choice_d": "Баға: 95",
+      "correct_answer": "D",
+      "explanation": "Екі аргумент арасына әдепкі бос орын қойылады."
+    },
+    {
+      "order": 17,
+      "text": "print('Бірінші\\nЕкінші') не істейді?",
+      "choice_a": "Екі жолға шығарады",
+      "choice_b": "\\n таңбасын міндетті көрсетеді",
+      "choice_c": "Мәтінді өшіреді",
+      "choice_d": "Қате шығарады",
+      "correct_answer": "A",
+      "explanation": "\\n — жаңа жолға көшу escape-таңбасы."
+    },
+    {
+      "order": 18,
+      "text": "print() жақшасын бос қалдырса не болады?",
+      "choice_a": "Бағдарлама жабылады",
+      "choice_b": "Бос жол шығарады",
+      "choice_c": "0 санын шығарады",
+      "choice_d": "Қате міндетті түрде",
+      "correct_answer": "B",
+      "explanation": "Аргументсіз print() жаңа жол шығарады."
+    },
+    {
+      "order": 19,
+      "text": "print(f'Жасы: {age}') қандай жазу түрін қолданады?",
+      "choice_a": "while циклін",
+      "choice_b": "Кортежді",
+      "choice_c": "f-string",
+      "choice_d": "Комментарийді",
+      "correct_answer": "C",
+      "explanation": "f-string мәтін ішіне айнымалы мәнін кірістіруге мүмкіндік береді."
+    },
+    {
+      "order": 20,
+      "text": "Мына кодта үтірдің орнына сызықша шығару үшін не қолданамыз? print('A', 'B', ...) ",
+      "choice_a": "end='-'",
+      "choice_b": "join='-'",
+      "choice_c": "split='-'",
+      "choice_d": "sep='-'",
+      "correct_answer": "D",
+      "explanation": "sep мәндерді бөліп тұратын таңбаны басқарады."
+    }
+  ],
+  "aiynymalylar": [
+    {
+      "order": 1,
+      "text": "Айнымалы дегеніміз не?",
+      "choice_a": "Мән сақтайтын атау",
+      "choice_b": "Тек математикалық таңба",
+      "choice_c": "Компьютер құрылғысы",
+      "choice_d": "Файл кеңейтімі",
+      "correct_answer": "A",
+      "explanation": "Айнымалы атауы арқылы мәнге қайта жүгінуге болады."
+    },
+    {
+      "order": 2,
+      "text": "x = 7 жазуында айнымалының атауы қайсы?",
+      "choice_a": "7",
+      "choice_b": "x",
+      "choice_c": "=",
+      "choice_d": "x = 7 түгел",
+      "correct_answer": "B",
+      "explanation": "Теңдік белгісінің сол жағында айнымалы атауы тұр."
+    },
+    {
+      "order": 3,
+      "text": "Python-да айнымалыға мән беру операторы қайсы?",
+      "choice_a": "==",
+      "choice_b": "!=",
+      "choice_c": "=",
+      "choice_d": ":=",
+      "correct_answer": "C",
+      "explanation": "= мәнді айнымалыға тағайындайды."
+    },
+    {
+      "order": 4,
+      "text": "name = 'Aruzhan' айнымалысының мәні қандай?",
+      "choice_a": "name сөзі",
+      "choice_b": "Aruzhan айнымалысы",
+      "choice_c": "Бос мән",
+      "choice_d": "Aruzhan мәтіні",
+      "correct_answer": "D",
+      "explanation": "Тырнақша ішіндегі мән — жол."
+    },
+    {
+      "order": 5,
+      "text": "Айнымалы атауы саннан бастала ала ма?",
+      "choice_a": "Жоқ",
+      "choice_b": "Иә, әрқашан",
+      "choice_c": "Тек нөлден басталса",
+      "choice_d": "Тек float болса",
+      "correct_answer": "A",
+      "explanation": "Python идентификаторы цифрдан басталмайды."
+    },
+    {
+      "order": 6,
+      "text": "Қай айнымалы атауы дұрыс?",
+      "choice_a": "student-age",
+      "choice_b": "student_age",
+      "choice_c": "2student",
+      "choice_d": "student age",
+      "correct_answer": "B",
+      "explanation": "Атау әріп/астын сызу таңбасынан басталып, дефис пен бос орын қолданбайды."
+    },
+    {
+      "order": 7,
+      "text": "Python-да age және Age бір айнымалы ма?",
+      "choice_a": "Иә, бірдей",
+      "choice_b": "Тек Windows-та бөлек",
+      "choice_c": "Жоқ, екеуі бөлек",
+      "choice_d": "Тек сандар болса бөлек",
+      "correct_answer": "C",
+      "explanation": "Python үлкен-кіші әріпті ажыратады."
+    },
+    {
+      "order": 8,
+      "text": "x = 4; x = 9 болғаннан кейін x мәні қандай?",
+      "choice_a": "4",
+      "choice_b": "13",
+      "choice_c": "Қате",
+      "choice_d": "9",
+      "correct_answer": "D",
+      "explanation": "Жаңа тағайындау бұрынғы мәнді алмастырады."
+    },
+    {
+      "order": 9,
+      "text": "Бір уақытта бірнеше айнымалыға мән беруге бола ма?",
+      "choice_a": "Иә, a, b = 1, 2",
+      "choice_b": "Жоқ",
+      "choice_c": "Тек функция ішінде",
+      "choice_d": "Тек мәтінге",
+      "correct_answer": "A",
+      "explanation": "Тізбектеп тағайындау бірнеше мәнді қатар береді."
+    },
+    {
+      "order": 10,
+      "text": "a = b = 5 жазуы нені білдіреді?",
+      "choice_a": "a-ға 5, b-ға 0",
+      "choice_b": "a және b екеуіне 5 беріледі",
+      "choice_c": "a мен b қосылады",
+      "choice_d": "Синтаксис қатесі",
+      "correct_answer": "B",
+      "explanation": "Тізбектей тағайындау екі атауға бір мән орнатады."
+    },
+    {
+      "order": 11,
+      "text": "Айнымалы атауында бос орын қолдануға бола ма?",
+      "choice_a": "Иә",
+      "choice_b": "Тек соңында",
+      "choice_c": "Жоқ",
+      "choice_d": "Тек басында",
+      "correct_answer": "C",
+      "explanation": "Бос орын идентификатор ішінде рұқсат етілмейді."
+    },
+    {
+      "order": 12,
+      "text": "Код: score = 10; score += 2. Соңында score қанша?",
+      "choice_a": "10",
+      "choice_b": "2",
+      "choice_c": "102",
+      "choice_d": "12",
+      "correct_answer": "D",
+      "explanation": "+= бар мәнге 2 қосады."
+    },
+    {
+      "order": 13,
+      "text": "Айнымалыға мәтін сақтаудың дұрыс үлгісі қайсы?",
+      "choice_a": "city = 'Semey'",
+      "choice_b": "city = Semey",
+      "choice_c": "'city' == Semey",
+      "choice_d": "city := 'Semey'",
+      "correct_answer": "A",
+      "explanation": "Мәтін тырнақшаға алынады және = арқылы тағайындалады."
+    },
+    {
+      "order": 14,
+      "text": "Python-да айнымалыны алдын ала типімен жариялау міндетті ме?",
+      "choice_a": "Иә, әрқашан int деп жазу керек",
+      "choice_b": "Жоқ",
+      "choice_c": "Тек мәтін үшін",
+      "choice_d": "Тек тізім үшін",
+      "correct_answer": "B",
+      "explanation": "Python динамикалық типтелген тіл, тип мәннен анықталады."
+    },
+    {
+      "order": 15,
+      "text": "Мына кодта x неге тең? x = 3; x = x * 2",
+      "choice_a": "3",
+      "choice_b": "5",
+      "choice_c": "6",
+      "choice_d": "32",
+      "correct_answer": "C",
+      "explanation": "Алдымен 3 екіге көбейтіліп, x-ке 6 беріледі."
+    },
+    {
+      "order": 16,
+      "text": "Тұрақты мәнге арналған атауларды Python дәстүрінде қалай жазады?",
+      "choice_a": "Тек кіші әріппен",
+      "choice_b": "Бос орынмен",
+      "choice_c": "Саннан бастап",
+      "choice_d": "БАС_ӘРІППЕН",
+      "correct_answer": "D",
+      "explanation": "Python-да тұрақтыларды үлкен әріппен жазу — келісім."
+    },
+    {
+      "order": 17,
+      "text": "Айнымалыны экранға шығару үшін не жазамыз?",
+      "choice_a": "print(variable)",
+      "choice_b": "show variable",
+      "choice_c": "display = variable",
+      "choice_d": "echo(variable)",
+      "correct_answer": "A",
+      "explanation": "print() функциясына айнымалы атауы беріледі."
+    },
+    {
+      "order": 18,
+      "text": "x = 8; y = x жазғаннан кейін y мәні қандай?",
+      "choice_a": "x мәтіні",
+      "choice_b": "8",
+      "choice_c": "0",
+      "choice_d": "Қате",
+      "correct_answer": "B",
+      "explanation": "y-ке x-тің сол сәттегі мәні көшіріледі."
+    },
+    {
+      "order": 19,
+      "text": "Қай атау Python-ның кілт сөзі болғандықтан айнымалы ретінде қолданылмауы керек?",
+      "choice_a": "student",
+      "choice_b": "total_sum",
+      "choice_c": "class",
+      "choice_d": "my_age",
+      "correct_answer": "C",
+      "explanation": "class — Python-да класс жариялайтын кілт сөз."
+    },
+    {
+      "order": 20,
+      "text": "Айнымалының ағымдағы мәнін жаңарту үшін не істейміз?",
+      "choice_a": "Компьютерді қайта қосамыз",
+      "choice_b": "Файл атын өзгертеміз",
+      "choice_c": "Комментарий қоямыз",
+      "choice_d": "Оған жаңа мән тағайындаймыз",
+      "correct_answer": "D",
+      "explanation": "Айнымалыға жаңа мән беру оның алдыңғы мәнін ауыстырады."
+    }
+  ],
+  "malimet-tipteri": [
+    {
+      "order": 1,
+      "text": "Бүтін сандардың Python типі қандай?",
+      "choice_a": "int",
+      "choice_b": "str",
+      "choice_c": "float",
+      "choice_d": "bool",
+      "correct_answer": "A",
+      "explanation": "int бүтін сандарды сақтайды."
+    },
+    {
+      "order": 2,
+      "text": "3.14 мәнінің типі қандай?",
+      "choice_a": "int",
+      "choice_b": "float",
+      "choice_c": "str",
+      "choice_d": "bool",
+      "correct_answer": "B",
+      "explanation": "Ондық бөлшегі бар сан float болады."
+    },
+    {
+      "order": 3,
+      "text": "'Сәлем' мәнінің типі қандай?",
+      "choice_a": "int",
+      "choice_b": "float",
+      "choice_c": "str",
+      "choice_d": "bool",
+      "correct_answer": "C",
+      "explanation": "Тырнақша ішіндегі мәтін str типіне жатады."
+    },
+    {
+      "order": 4,
+      "text": "True және False қандай тип?",
+      "choice_a": "str",
+      "choice_b": "int",
+      "choice_c": "float",
+      "choice_d": "bool",
+      "correct_answer": "D",
+      "explanation": "bool логикалық екі мәннің бірін қабылдайды."
+    },
+    {
+      "order": 5,
+      "text": "Мәннің типін анықтайтын функция қайсы?",
+      "choice_a": "type()",
+      "choice_b": "kind()",
+      "choice_c": "typeof()",
+      "choice_d": "classof()",
+      "correct_answer": "A",
+      "explanation": "type(value) мәннің типін көрсетеді."
+    },
+    {
+      "order": 6,
+      "text": "int('25') нәтижесі қандай?",
+      "choice_a": "'25' мәтіні",
+      "choice_b": "25 бүтін саны",
+      "choice_c": "25.0",
+      "choice_d": "Қате әрқашан",
+      "correct_answer": "B",
+      "explanation": "int() сандық мәтінді бүтін санға түрлендіреді."
+    },
+    {
+      "order": 7,
+      "text": "str(42) нәтижесінің типі қандай?",
+      "choice_a": "int",
+      "choice_b": "float",
+      "choice_c": "str",
+      "choice_d": "bool",
+      "correct_answer": "C",
+      "explanation": "str() мәнді мәтінге айналдырады."
+    },
+    {
+      "order": 8,
+      "text": "float(5) нәтижесі қандай?",
+      "choice_a": "'5'",
+      "choice_b": "5",
+      "choice_c": "False",
+      "choice_d": "5.0",
+      "correct_answer": "D",
+      "explanation": "float() бүтін санды бөлшек типіне айналдырады."
+    },
+    {
+      "order": 9,
+      "text": "bool(0) нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "True",
+      "choice_c": "0",
+      "choice_d": "None",
+      "correct_answer": "A",
+      "explanation": "Нөл сандық мәні логикалық контексте жалған."
+    },
+    {
+      "order": 10,
+      "text": "bool('Python') нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "True",
+      "choice_c": "'Python'",
+      "choice_d": "Қате",
+      "correct_answer": "B",
+      "explanation": "Бос емес жол bool контекстінде True болады."
+    },
+    {
+      "order": 11,
+      "text": "Қайсысы бүтін сан?",
+      "choice_a": "12.5",
+      "choice_b": "'12'",
+      "choice_c": "-12",
+      "choice_d": "True",
+      "correct_answer": "C",
+      "explanation": "-12 — int типіндегі бүтін сан."
+    },
+    {
+      "order": 12,
+      "text": "Қайсысы мәтін?",
+      "choice_a": "2026",
+      "choice_b": "20.26",
+      "choice_c": "False",
+      "choice_d": "'2026'",
+      "correct_answer": "D",
+      "explanation": "Тырнақша ішіндегі цифрлар да str болып саналады."
+    },
+    {
+      "order": 13,
+      "text": "type(7) нәтижесі қандай типті көрсетеді?",
+      "choice_a": "int",
+      "choice_b": "float",
+      "choice_c": "str",
+      "choice_d": "bool",
+      "correct_answer": "A",
+      "explanation": "7 — бүтін сан."
+    },
+    {
+      "order": 14,
+      "text": "Python-да 1 == True өрнегінің нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "True",
+      "choice_c": "1",
+      "choice_d": "Қате",
+      "correct_answer": "B",
+      "explanation": "Python-да bool типі int-тен тарайды, True саны 1-ге тең."
+    },
+    {
+      "order": 15,
+      "text": "'3' + '4' амалының нәтижесі қандай?",
+      "choice_a": "7",
+      "choice_b": "12",
+      "choice_c": "'34'",
+      "choice_d": "Қате",
+      "correct_answer": "C",
+      "explanation": "Екі str қосылса, жолдар біріктіріледі."
+    },
+    {
+      "order": 16,
+      "text": "3 + 4.5 нәтижесінің типі қандай?",
+      "choice_a": "int",
+      "choice_b": "str",
+      "choice_c": "bool",
+      "choice_d": "float",
+      "correct_answer": "D",
+      "explanation": "int пен float қосындысы float болады."
+    },
+    {
+      "order": 17,
+      "text": "None мәні нені білдіреді?",
+      "choice_a": "Мәннің жоқтығын білдіретін арнайы объект",
+      "choice_b": "Нөл саны",
+      "choice_c": "Бос жол",
+      "choice_d": "False-пен дәл бірдей тип",
+      "correct_answer": "A",
+      "explanation": "None — мән жоқ екенін білдіретін арнайы мән."
+    },
+    {
+      "order": 18,
+      "text": "Қате түрлендірудің мысалы қайсы?",
+      "choice_a": "int('12')",
+      "choice_b": "int('алма')",
+      "choice_c": "float('2.5')",
+      "choice_d": "str(10)",
+      "correct_answer": "B",
+      "explanation": "'алма' мәтінін бүтін санға айналдыру мүмкін емес."
+    },
+    {
+      "order": 19,
+      "text": "type(False) нәтижесі қандай?",
+      "choice_a": "int",
+      "choice_b": "str",
+      "choice_c": "bool",
+      "choice_d": "float",
+      "correct_answer": "C",
+      "explanation": "False — bool типіндегі логикалық мән."
+    },
+    {
+      "order": 20,
+      "text": "'5' пен 5-тің негізгі айырмашылығы қандай?",
+      "choice_a": "Екеуі де int",
+      "choice_b": "Екеуі де str",
+      "choice_c": "Еш айырмасы жоқ",
+      "choice_d": "Біріншісі str, екіншісі int",
+      "correct_answer": "D",
+      "explanation": "Тырнақша ішіндегі 5 мәтін, ал тырнақшасыз 5 сан."
+    }
+  ],
+  "input": [
+    {
+      "order": 1,
+      "text": "input() функциясы не істейді?",
+      "choice_a": "Пайдаланушыдан мәтін енгізуді сұрайды",
+      "choice_b": "Экранға сурет шығарады",
+      "choice_c": "Циклді тоқтатады",
+      "choice_d": "Файлды жабады",
+      "correct_answer": "A",
+      "explanation": "input() енгізілген деректі жол ретінде қайтарады."
+    },
+    {
+      "order": 2,
+      "text": "input() қай типтегі мәнді қайтарады?",
+      "choice_a": "int",
+      "choice_b": "str",
+      "choice_c": "float",
+      "choice_d": "bool",
+      "correct_answer": "B",
+      "explanation": "Енгізілген таңбалар бастапқыда мәтін болады."
+    },
+    {
+      "order": 3,
+      "text": "Пайдаланушы енгізген жасты бүтін санға айналдыру үлгісі қайсы?",
+      "choice_a": "str(input())",
+      "choice_b": "input(int)",
+      "choice_c": "int(input())",
+      "choice_d": "float.str(input())",
+      "correct_answer": "C",
+      "explanation": "int(input()) енгізілген мәтінді бүтін санға айналдырады."
+    },
+    {
+      "order": 4,
+      "text": "input('Атың кім? ') ішіндегі мәтіннің міндеті қандай?",
+      "choice_a": "Айнымалыны атау",
+      "choice_b": "Жауапты автоматты таңдау",
+      "choice_c": "Кодты түсініктеме ету",
+      "choice_d": "Пайдаланушыға сұрақ-пәрмен көрсету",
+      "correct_answer": "D",
+      "explanation": "input() аргументі енгізу алдында көрсетілетін шақыру мәтіні."
+    },
+    {
+      "order": 5,
+      "text": "age = input() кейін age мәні '15' болса, оның типі қандай?",
+      "choice_a": "str",
+      "choice_b": "int",
+      "choice_c": "float",
+      "choice_d": "bool",
+      "correct_answer": "A",
+      "explanation": "input() нәтижесі автоматты түрде санға айналмайды."
+    },
+    {
+      "order": 6,
+      "text": "Енгізілген ондық санды float-қа айналдыру үшін не қолданамыз?",
+      "choice_a": "int(input())",
+      "choice_b": "float(input())",
+      "choice_c": "str(float)",
+      "choice_d": "input().float",
+      "correct_answer": "B",
+      "explanation": "float() ондық сан мәтінін бөлшек санға айналдырады."
+    },
+    {
+      "order": 7,
+      "text": "Мына код не істейді? name = input('Атың: '); print(name)",
+      "choice_a": "Атын автоматты ойлап табады",
+      "choice_b": "Файл жасайды",
+      "choice_c": "Енгізілген атты қайта шығарады",
+      "choice_d": "Әрқашан қате береді",
+      "correct_answer": "C",
+      "explanation": "Енгізілген мән name айнымалысына сақталып, print арқылы шығады."
+    },
+    {
+      "order": 8,
+      "text": "Пайдаланушы сан орнына әріп енгізсе, int(input()) не істеуі мүмкін?",
+      "choice_a": "Әріпті нөлге айналдырады",
+      "choice_b": "Санды өзі табады",
+      "choice_c": "Бағдарламаны автоматты түзетеді",
+      "choice_d": "ValueError қатесін береді",
+      "correct_answer": "D",
+      "explanation": "int() сан емес мәтінді түрлендіре алмайды."
+    },
+    {
+      "order": 9,
+      "text": "Екі санды input арқылы алып қосу үшін дұрыс жол қайсы?",
+      "choice_a": "a = int(input()); b = int(input()); print(a + b)",
+      "choice_b": "a = input() + input()",
+      "choice_c": "print(input + input)",
+      "choice_d": "int = input(a, b)",
+      "correct_answer": "A",
+      "explanation": "Екі енгізуді int-ке айналдырып, кейін қосамыз."
+    },
+    {
+      "order": 10,
+      "text": "input() ішіндегі бос жақша нені білдіреді?",
+      "choice_a": "Енгізуге тыйым салынған",
+      "choice_b": "Арнайы шақыру мәтіні берілмеген",
+      "choice_c": "Тек сан енгізіледі",
+      "choice_d": "Файлдан оқылады",
+      "correct_answer": "B",
+      "explanation": "Аргументсіз input() да пайдаланушыдан дерек күтеді."
+    },
+    {
+      "order": 11,
+      "text": "Мәтін енгізгенде шеткі бос орындарды алып тастау үшін қандай әдіс ыңғайлы?",
+      "choice_a": "split()",
+      "choice_b": "append()",
+      "choice_c": "strip()",
+      "choice_d": "remove()",
+      "correct_answer": "C",
+      "explanation": "strip() жолдың басы мен соңындағы бос орындарды алып тастайды."
+    },
+    {
+      "order": 12,
+      "text": "Енгізілген жауапты кіші әріпке айналдыру үшін не қолдануға болады?",
+      "choice_a": "upper()",
+      "choice_b": "title()",
+      "choice_c": "capitalize_all()",
+      "choice_d": "lower()",
+      "correct_answer": "D",
+      "explanation": "lower() жолдағы әріптерді кіші әріпке ауыстырады."
+    },
+    {
+      "order": 13,
+      "text": "Мына код: n = int(input()); print(n * 2). Пайдаланушы 6 енгізсе не шығады?",
+      "choice_a": "12",
+      "choice_b": "66",
+      "choice_c": "6",
+      "choice_d": "Қате",
+      "correct_answer": "A",
+      "explanation": "6 бүтін санға айналып, екіге көбейтіледі."
+    },
+    {
+      "order": 14,
+      "text": "input() қолданғанда енгізу қашан аяқталады?",
+      "choice_a": "Тышқанды екі рет басқанда",
+      "choice_b": "Пайдаланушы Enter басқанда",
+      "choice_c": "Компьютер сөнгенде ғана",
+      "choice_d": "Бос орын енгізгенде",
+      "correct_answer": "B",
+      "explanation": "Консольде Enter пернесі енгізуді аяқтайды."
+    },
+    {
+      "order": 15,
+      "text": "Енгізілген мәтіннің ұзындығын қалай табуға болады?",
+      "choice_a": "size(input())",
+      "choice_b": "count.input()",
+      "choice_c": "len(input())",
+      "choice_d": "input.length",
+      "correct_answer": "C",
+      "explanation": "len() жолдағы таңбалар санын қайтарады."
+    },
+    {
+      "order": 16,
+      "text": "Қай код пайдаланушыдан туған жылын алып, сақтайды?",
+      "choice_a": "year == input('Туған жыл: ')",
+      "choice_b": "input = year",
+      "choice_c": "print = input(year)",
+      "choice_d": "year = input('Туған жыл: ')",
+      "correct_answer": "D",
+      "explanation": "= енгізілген мәнді year айнымалысына тағайындайды."
+    },
+    {
+      "order": 17,
+      "text": "Енгізілген екі мәннің екеуін де сан ретінде пайдалану үшін не істеу керек?",
+      "choice_a": "Әр енгізуді int() немесе float() арқылы түрлендіру",
+      "choice_b": "Оларды тырнақшаға алу",
+      "choice_c": "print() қолдану",
+      "choice_d": "Комментарий жазу",
+      "correct_answer": "A",
+      "explanation": "Арифметика жасау үшін жолдарды сандық типке түрлендіреміз."
+    },
+    {
+      "order": 18,
+      "text": "input('Жауап: ') нәтижесін бірден шартта тексеруге бола ма?",
+      "choice_a": "Жоқ, input тек сан қабылдайды",
+      "choice_b": "Иә, енгізілген жолды == арқылы салыстыруға болады",
+      "choice_c": "Тек for ішінде",
+      "choice_d": "Тек файлда",
+      "correct_answer": "B",
+      "explanation": "input() қайтарған str мәнін шартта тексеруге болады."
+    },
+    {
+      "order": 19,
+      "text": "Қай код 0.5 енгізілген мәнді дұрыс бөлшек сан ретінде оқиды?",
+      "choice_a": "number = int(input())",
+      "choice_b": "number = bool(input())",
+      "choice_c": "number = float(input())",
+      "choice_d": "number = str(float)",
+      "correct_answer": "C",
+      "explanation": "float() ондық бөлшек мәнді оқуға арналған."
+    },
+    {
+      "order": 20,
+      "text": "Енгізу мен шығарудың қарапайым реті қайсы?",
+      "choice_a": "print() арқылы алу, input() арқылы сақтау",
+      "choice_b": "Модуль өшіру, файл ашу",
+      "choice_c": "Тек комментарий жазу",
+      "choice_d": "input() арқылы алу, айнымалыға сақтау, print() арқылы шығару",
+      "correct_answer": "D",
+      "explanation": "Кәдімгі консоль бағдарламасы деректі алып, өңдеп, нәтижені көрсетеді."
+    }
+  ],
+  "matematikalyk-amaldar": [
+    {
+      "order": 1,
+      "text": "Python-да қосу операторы қайсы?",
+      "choice_a": "+",
+      "choice_b": "-",
+      "choice_c": "*",
+      "choice_d": "/",
+      "correct_answer": "A",
+      "explanation": "+ екі мәнді қосады."
+    },
+    {
+      "order": 2,
+      "text": "Көбейту операторы қайсы?",
+      "choice_a": "x",
+      "choice_b": "*",
+      "choice_c": "**",
+      "choice_d": "%",
+      "correct_answer": "B",
+      "explanation": "* көбейтуге арналған."
+    },
+    {
+      "order": 3,
+      "text": "Бөлу операторы қайсы?",
+      "choice_a": "//",
+      "choice_b": "%",
+      "choice_c": "/",
+      "choice_d": "\\",
+      "correct_answer": "C",
+      "explanation": "/ кәдімгі бөлуді орындайды."
+    },
+    {
+      "order": 4,
+      "text": "7 // 2 нәтижесі қандай?",
+      "choice_a": "3.5",
+      "choice_b": "1",
+      "choice_c": "4",
+      "choice_d": "3",
+      "correct_answer": "D",
+      "explanation": "// бөлудің бүтін бөлігін қайтарады."
+    },
+    {
+      "order": 5,
+      "text": "7 % 2 нәтижесі қандай?",
+      "choice_a": "1",
+      "choice_b": "3",
+      "choice_c": "3.5",
+      "choice_d": "2",
+      "correct_answer": "A",
+      "explanation": "% бөлгендегі қалдықты қайтарады."
+    },
+    {
+      "order": 6,
+      "text": "2 ** 3 нәтижесі қандай?",
+      "choice_a": "6",
+      "choice_b": "8",
+      "choice_c": "9",
+      "choice_d": "5",
+      "correct_answer": "B",
+      "explanation": "** дәрежеге көтеру: 2³ = 8."
+    },
+    {
+      "order": 7,
+      "text": "10 - 4 нәтижесі қандай?",
+      "choice_a": "14",
+      "choice_b": "40",
+      "choice_c": "6",
+      "choice_d": "4",
+      "correct_answer": "C",
+      "explanation": "Азайту амалы 10-нан 4-ті алады."
+    },
+    {
+      "order": 8,
+      "text": "Амалдардың орындалу ретін өзгерту үшін не қолданамыз?",
+      "choice_a": "Тырнақшаларды",
+      "choice_b": "Комментарийді",
+      "choice_c": "Үтірді",
+      "choice_d": "Жақшаларды",
+      "correct_answer": "D",
+      "explanation": "Жақша ішіндегі өрнек алдымен есептеледі."
+    },
+    {
+      "order": 9,
+      "text": "2 + 3 * 4 нәтижесі қандай?",
+      "choice_a": "14",
+      "choice_b": "20",
+      "choice_c": "24",
+      "choice_d": "9",
+      "correct_answer": "A",
+      "explanation": "Көбейту қосуға қарағанда бұрын орындалады."
+    },
+    {
+      "order": 10,
+      "text": "(2 + 3) * 4 нәтижесі қандай?",
+      "choice_a": "14",
+      "choice_b": "20",
+      "choice_c": "24",
+      "choice_d": "9",
+      "correct_answer": "B",
+      "explanation": "Жақша ішіндегі 5 алдымен есептеліп, 4-ке көбейеді."
+    },
+    {
+      "order": 11,
+      "text": "10 / 2 нәтижесі Python-да қандай?",
+      "choice_a": "5",
+      "choice_b": "2",
+      "choice_c": "5.0",
+      "choice_d": "0.5",
+      "correct_answer": "C",
+      "explanation": "/ операторы float нәтижесін береді."
+    },
+    {
+      "order": 12,
+      "text": "10 // 3 нәтижесі қандай?",
+      "choice_a": "3.333...",
+      "choice_b": "1",
+      "choice_c": "4",
+      "choice_d": "3",
+      "correct_answer": "D",
+      "explanation": "Бүтін бөлу бөлшек бөлігін алып тастайды."
+    },
+    {
+      "order": 13,
+      "text": "Қандай функция санның модулін (абсолют мәнін) қайтарады?",
+      "choice_a": "abs()",
+      "choice_b": "round()",
+      "choice_c": "len()",
+      "choice_d": "sum()",
+      "correct_answer": "A",
+      "explanation": "abs(-7) нәтижесі 7 болады."
+    },
+    {
+      "order": 14,
+      "text": "round(3.14159, 2) нәтижесі қандай?",
+      "choice_a": "3.1",
+      "choice_b": "3.14",
+      "choice_c": "3.15",
+      "choice_d": "3.14159",
+      "correct_answer": "B",
+      "explanation": "round(x, 2) санды екі ондық таңбаға дейін дөңгелектейді."
+    },
+    {
+      "order": 15,
+      "text": "Қай амал қалдықты табады?",
+      "choice_a": "//",
+      "choice_b": "**",
+      "choice_c": "%",
+      "choice_d": "==",
+      "correct_answer": "C",
+      "explanation": "% — modulo, бөлуден қалған қалдықты береді."
+    },
+    {
+      "order": 16,
+      "text": "0-ге бөлу әрекеті қандай нәтиже береді?",
+      "choice_a": "0",
+      "choice_b": "1",
+      "choice_c": "None",
+      "choice_d": "ZeroDivisionError қатесін",
+      "correct_answer": "D",
+      "explanation": "Санды нөлге бөлуге болмайды, Python қате береді."
+    },
+    {
+      "order": 17,
+      "text": "x += 5 жазуы нені білдіреді?",
+      "choice_a": "x = x + 5",
+      "choice_b": "x = 5",
+      "choice_c": "x = x * 5",
+      "choice_d": "x == 5",
+      "correct_answer": "A",
+      "explanation": "+= айнымалыға берілген мәнді қосады."
+    },
+    {
+      "order": 18,
+      "text": "3 ** 2 нәтижесі қандай?",
+      "choice_a": "6",
+      "choice_b": "9",
+      "choice_c": "8",
+      "choice_d": "5",
+      "correct_answer": "B",
+      "explanation": "3-тің квадраты 9-ға тең."
+    },
+    {
+      "order": 19,
+      "text": "Код: a = 17; print(a % 5). Не шығады?",
+      "choice_a": "3",
+      "choice_b": "3.4",
+      "choice_c": "2",
+      "choice_d": "5",
+      "correct_answer": "C",
+      "explanation": "17-ні 5-ке бөлгендегі қалдық — 2."
+    },
+    {
+      "order": 20,
+      "text": "Код: print(5 * (2 + 1)). Нәтиже қандай?",
+      "choice_a": "11",
+      "choice_b": "13",
+      "choice_c": "7",
+      "choice_d": "15",
+      "correct_answer": "D",
+      "explanation": "Алдымен жақша: 3, содан соң 5 × 3 = 15."
+    }
+  ],
+  "salystyru-amaldary": [
+    {
+      "order": 1,
+      "text": "Екі мәннің теңдігін тексеретін оператор қайсы?",
+      "choice_a": "==",
+      "choice_b": "=",
+      "choice_c": "!=",
+      "choice_d": ">",
+      "correct_answer": "A",
+      "explanation": "== екі мәннің тең немесе тең еместігін салыстырады."
+    },
+    {
+      "order": 2,
+      "text": "Тең емес деген оператор қайсы?",
+      "choice_a": "=",
+      "choice_b": "!=",
+      "choice_c": "==",
+      "choice_d": "<=",
+      "correct_answer": "B",
+      "explanation": "!= мәндердің әртүрлі екенін тексереді."
+    },
+    {
+      "order": 3,
+      "text": "Үлкен немесе тең операторы қайсы?",
+      "choice_a": ">",
+      "choice_b": "<=",
+      "choice_c": ">=",
+      "choice_d": "==",
+      "correct_answer": "C",
+      "explanation": ">= сол жақ мән үлкен не тең екенін тексереді."
+    },
+    {
+      "order": 4,
+      "text": "5 > 3 нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "5",
+      "choice_c": "3",
+      "choice_d": "True",
+      "correct_answer": "D",
+      "explanation": "5 саны 3-тен үлкен, сондықтан нәтиже True."
+    },
+    {
+      "order": 5,
+      "text": "2 == 3 нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "True",
+      "choice_c": "2",
+      "choice_d": "Қате",
+      "correct_answer": "A",
+      "explanation": "2 мен 3 тең емес."
+    },
+    {
+      "order": 6,
+      "text": "'a' == 'a' нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "True",
+      "choice_c": "'a'",
+      "choice_d": "Қате",
+      "correct_answer": "B",
+      "explanation": "Екі жолдың мазмұны бірдей."
+    },
+    {
+      "order": 7,
+      "text": "Айнымалыға мән беру мен теңдікті тексерудің айырмасы қандай?",
+      "choice_a": "Екеуі бірдей",
+      "choice_b": "= салыстырады, == көбейтеді",
+      "choice_c": "= мән береді, == салыстырады",
+      "choice_d": "== мәтін шығарады",
+      "correct_answer": "C",
+      "explanation": "Тағайындау мен салыстыру — екі бөлек әрекет."
+    },
+    {
+      "order": 8,
+      "text": "10 <= 10 нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "10",
+      "choice_c": "Қате",
+      "choice_d": "True",
+      "correct_answer": "D",
+      "explanation": "<= тең болған жағдайды да қамтиды."
+    },
+    {
+      "order": 9,
+      "text": "'Python' == 'python' нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "True",
+      "choice_c": "python",
+      "choice_d": "Қате",
+      "correct_answer": "A",
+      "explanation": "Жолдарды салыстыруда регистр ескеріледі."
+    },
+    {
+      "order": 10,
+      "text": "3 != 4 нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "True",
+      "choice_c": "4",
+      "choice_d": "3",
+      "correct_answer": "B",
+      "explanation": "3 пен 4 әртүрлі, сондықтан != ақиқат."
+    },
+    {
+      "order": 11,
+      "text": "Қай оператор кіші екенін тексереді?",
+      "choice_a": ">",
+      "choice_b": "==",
+      "choice_c": "<",
+      "choice_d": "!=",
+      "correct_answer": "C",
+      "explanation": "< сол жақ мән оң жақтан кіші ме деп тексереді."
+    },
+    {
+      "order": 12,
+      "text": "8 >= 9 нәтижесі қандай?",
+      "choice_a": "True",
+      "choice_b": "8",
+      "choice_c": "9",
+      "choice_d": "False",
+      "correct_answer": "D",
+      "explanation": "8 саны 9-дан үлкен де емес, тең де емес."
+    },
+    {
+      "order": 13,
+      "text": "Салыстыру өрнегінің нәтижесі көбіне қандай тип болады?",
+      "choice_a": "bool",
+      "choice_b": "str",
+      "choice_c": "list",
+      "choice_d": "float",
+      "correct_answer": "A",
+      "explanation": "Салыстыру True немесе False қайтарады."
+    },
+    {
+      "order": 14,
+      "text": "1 < 2 < 3 нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "True",
+      "choice_c": "1",
+      "choice_d": "Қате",
+      "correct_answer": "B",
+      "explanation": "Тізбекті салыстыру екі шарттың да ақиқат екенін тексереді."
+    },
+    {
+      "order": 15,
+      "text": "'алма' < 'өрік' сияқты жол салыстыруы нені негізге алады?",
+      "choice_a": "Жол ұзындығына ғана",
+      "choice_b": "Сөздегі дауысты санына",
+      "choice_c": "Әріптердің Unicode ретіне",
+      "choice_d": "Кездейсоқ мәнге",
+      "correct_answer": "C",
+      "explanation": "Жолдар лексикографиялық Unicode ретімен салыстырылады."
+    },
+    {
+      "order": 16,
+      "text": "x = 5; x == 5 өрнегі не береді?",
+      "choice_a": "False",
+      "choice_b": "5",
+      "choice_c": "Қате",
+      "choice_d": "True",
+      "correct_answer": "D",
+      "explanation": "x мәні 5-ке тең, сондықтан салыстыру ақиқат."
+    },
+    {
+      "order": 17,
+      "text": "Қай өрнек 4 санының 4-тен үлкен емес екенін тексереді?",
+      "choice_a": "4 <= 4",
+      "choice_b": "4 > 4",
+      "choice_c": "4 != 4",
+      "choice_d": "4 == 5",
+      "correct_answer": "A",
+      "explanation": "4 <= 4 тең болғандықтан True."
+    },
+    {
+      "order": 18,
+      "text": "not (2 > 5) нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "True",
+      "choice_c": "2",
+      "choice_d": "5",
+      "correct_answer": "B",
+      "explanation": "2 > 5 — False, not оны True етеді."
+    },
+    {
+      "order": 19,
+      "text": "Егер a=7, b=7 болса, a != b нәтижесі қандай?",
+      "choice_a": "True",
+      "choice_b": "7",
+      "choice_c": "False",
+      "choice_d": "Қате",
+      "correct_answer": "C",
+      "explanation": "Екі мән тең болғандықтан тең емес шарты жалған."
+    },
+    {
+      "order": 20,
+      "text": "Салыстыру операторларын қай жерде жиі қолданамыз?",
+      "choice_a": "Тек файл атауында",
+      "choice_b": "Тек import ішінде",
+      "choice_c": "Тек комментарийде",
+      "choice_d": "if және while шарттарында",
+      "correct_answer": "D",
+      "explanation": "Салыстыру нәтижесі басқару құрылымдарының шарттарына беріледі."
+    }
+  ],
+  "if-else": [
+    {
+      "order": 1,
+      "text": "if операторы не үшін қолданылады?",
+      "choice_a": "Шартты тексеру үшін",
+      "choice_b": "Файл ашу үшін",
+      "choice_c": "Модуль орнату үшін",
+      "choice_d": "Мәтінді біріктіру үшін",
+      "correct_answer": "A",
+      "explanation": "if шарт True болғанда тиісті блокты орындайды."
+    },
+    {
+      "order": 2,
+      "text": "Шарт жалған болса, балама әрекетті қай оператор орындайды?",
+      "choice_a": "elif",
+      "choice_b": "else",
+      "choice_c": "for",
+      "choice_d": "def",
+      "correct_answer": "B",
+      "explanation": "else алдыңғы шарттардың ешқайсысы орындалмағанда іске қосылады."
+    },
+    {
+      "order": 3,
+      "text": "Қосымша шартты тексеру үшін қай сөз қолданылады?",
+      "choice_a": "elseif()",
+      "choice_b": "otherwise",
+      "choice_c": "elif",
+      "choice_d": "switch",
+      "correct_answer": "C",
+      "explanation": "elif бірнеше шартты кезекпен тексеруге мүмкіндік береді."
+    },
+    {
+      "order": 4,
+      "text": "Python-да if жолының соңына не қойылады?",
+      "choice_a": ";",
+      "choice_b": ".",
+      "choice_c": ",",
+      "choice_d": ":",
+      "correct_answer": "D",
+      "explanation": "Шарт блогының басталуын қос нүкте көрсетеді."
+    },
+    {
+      "order": 5,
+      "text": "if x > 0: кейінгі команда қалай жазылады?",
+      "choice_a": "Шегініспен",
+      "choice_b": "Міндетті түрде сол жақ шеттен",
+      "choice_c": "Тырнақша ішінде",
+      "choice_d": "# таңбасынан кейін",
+      "correct_answer": "A",
+      "explanation": "Python код блоктарын шегініс арқылы анықтайды."
+    },
+    {
+      "order": 6,
+      "text": "x = 4 болса, if x > 2: шарты қандай?",
+      "choice_a": "False",
+      "choice_b": "True",
+      "choice_c": "4",
+      "choice_d": "Қате",
+      "correct_answer": "B",
+      "explanation": "4 саны 2-ден үлкен."
+    },
+    {
+      "order": 7,
+      "text": "if False: блогы орындала ма?",
+      "choice_a": "Иә, әрқашан",
+      "choice_b": "Тек бірінші рет",
+      "choice_c": "Жоқ",
+      "choice_d": "Тек мәтін болса",
+      "correct_answer": "C",
+      "explanation": "Шарт False болса, if блогы өткізіледі."
+    },
+    {
+      "order": 8,
+      "text": "if/elif/else құрылымында бір тексеріс тізбегінде әдетте неше блок таңдалады?",
+      "choice_a": "Барлығы міндетті",
+      "choice_b": "Екеуі міндетті",
+      "choice_c": "Ешқайсысы емес",
+      "choice_d": "Біреуі ғана",
+      "correct_answer": "D",
+      "explanation": "Бірінші ақиқат шарттың блогы орындалып, қалғандары өткізіледі."
+    },
+    {
+      "order": 9,
+      "text": "Қай жазылым дұрыс?",
+      "choice_a": "if age >= 18:",
+      "choice_b": "if age >= 18",
+      "choice_c": "if (age >= 18) then",
+      "choice_d": "when age >= 18:",
+      "correct_answer": "A",
+      "explanation": "Python-да if шартынан кейін қос нүкте қойылады."
+    },
+    {
+      "order": 10,
+      "text": "age = 15 болса, if age >= 18: else: құрылымында қай блок орындалады?",
+      "choice_a": "if",
+      "choice_b": "else",
+      "choice_c": "екеуі де",
+      "choice_d": "ешқайсысы",
+      "correct_answer": "B",
+      "explanation": "15 саны 18-ден кіші болғандықтан шарт False."
+    },
+    {
+      "order": 11,
+      "text": "if ішінде екінші if қолдану қалай аталады?",
+      "choice_a": "Модульдік шарт",
+      "choice_b": "Файл шарты",
+      "choice_c": "Кірістірілген шарт",
+      "choice_d": "Тізім шарты",
+      "correct_answer": "C",
+      "explanation": "Бір шарт блогының ішіндегі келесі if — nested if."
+    },
+    {
+      "order": 12,
+      "text": "if x: жазғанда x қандай мән болса, блок орындалады?",
+      "choice_a": "Тек 0",
+      "choice_b": "Тек бос жол",
+      "choice_c": "Тек None",
+      "choice_d": "Ақиқат мән (truthy)",
+      "correct_answer": "D",
+      "explanation": "Шарт орнында Python мәннің ақиқаттық мәнін тексереді."
+    },
+    {
+      "order": 13,
+      "text": "if not is_ready: нені білдіреді?",
+      "choice_a": "is_ready жалған болса шарт ақиқат",
+      "choice_b": "is_ready міндетті True",
+      "choice_c": "is_ready санға айналады",
+      "choice_d": "Шарт орындалмайды",
+      "correct_answer": "A",
+      "explanation": "not логикалық мәнді кері аударады."
+    },
+    {
+      "order": 14,
+      "text": "Қай оператор екі шарттың біреуін тексеретін логикалық құрылым емес?",
+      "choice_a": "and",
+      "choice_b": "elif",
+      "choice_c": "or",
+      "choice_d": "not",
+      "correct_answer": "B",
+      "explanation": "elif — шарт тармағы, ал and/or/not — логикалық операторлар."
+    },
+    {
+      "order": 15,
+      "text": "x = 10; if x > 5: print('Үлкен') не шығарады?",
+      "choice_a": "Кіші",
+      "choice_b": "10",
+      "choice_c": "Үлкен",
+      "choice_d": "Ештеңе",
+      "correct_answer": "C",
+      "explanation": "10 > 5 ақиқат, сондықтан print орындалады."
+    },
+    {
+      "order": 16,
+      "text": "else сөзінен кейін қос нүкте керек пе?",
+      "choice_a": "Жоқ",
+      "choice_b": "Тек бірнеше жол болса",
+      "choice_c": "Тек сан үшін",
+      "choice_d": "Иә",
+      "correct_answer": "D",
+      "explanation": "else: — Python синтаксисінің бөлігі."
+    },
+    {
+      "order": 17,
+      "text": "elif орнына бірнеше бөлек if жазсақ, айырмашылығы қандай болуы мүмкін?",
+      "choice_a": "Бірнеше if-тің бәрі орындалуы мүмкін",
+      "choice_b": "Тек біреуі міндетті",
+      "choice_c": "Ешқайсысы орындалмайды",
+      "choice_d": "Код автоматты тоқтайды",
+      "correct_answer": "A",
+      "explanation": "Бөлек if шарттары әрқайсысы жеке тексеріледі."
+    },
+    {
+      "order": 18,
+      "text": "if score >= 90: print('A') шартында score=95 болса не шығады?",
+      "choice_a": "Ештеңе",
+      "choice_b": "A",
+      "choice_c": "95",
+      "choice_d": "Қате",
+      "correct_answer": "B",
+      "explanation": "95 саны 90-нан үлкен не тең."
+    },
+    {
+      "order": 19,
+      "text": "Шарттарда == не үшін керек?",
+      "choice_a": "Мән беру үшін",
+      "choice_b": "Қосу үшін",
+      "choice_c": "Екі мәннің теңдігін тексеру үшін",
+      "choice_d": "Циклді аяқтау үшін",
+      "correct_answer": "C",
+      "explanation": "== салыстыру операторы."
+    },
+    {
+      "order": 20,
+      "text": "if блогындағы шегініс әртүрлі болса не болуы мүмкін?",
+      "choice_a": "Код автоматты реттеледі",
+      "choice_b": "Компьютер өшеді",
+      "choice_c": "Тек қаріп өзгереді",
+      "choice_d": "IndentationError немесе логиканың бұзылуы",
+      "correct_answer": "D",
+      "explanation": "Блоктар бірдей деңгейде бірдей шегініспен жазылуы керек."
+    }
+  ],
+  "logikalyk-operatorlar": [
+    {
+      "order": 1,
+      "text": "and операторы қашан True қайтарады?",
+      "choice_a": "Екі шарт та True болғанда",
+      "choice_b": "Кемінде біреуі True болса",
+      "choice_c": "Екеуі де False болса",
+      "choice_d": "Әрқашан",
+      "correct_answer": "A",
+      "explanation": "and барлық операнд ақиқат болғанда ғана True береді."
+    },
+    {
+      "order": 2,
+      "text": "or операторы қашан True болады?",
+      "choice_a": "Тек екеуі де True болса",
+      "choice_b": "Кемінде бір шарт True болса",
+      "choice_c": "Екеуі де False болса",
+      "choice_d": "Ешқашан",
+      "correct_answer": "B",
+      "explanation": "or кемінде бір ақиқат мән болғанда True қайтарады."
+    },
+    {
+      "order": 3,
+      "text": "not операторы не істейді?",
+      "choice_a": "Екі санды қосады",
+      "choice_b": "Мәтінді бөледі",
+      "choice_c": "Логикалық мәнді кері аударады",
+      "choice_d": "Циклді бастайды",
+      "correct_answer": "C",
+      "explanation": "not True → False, not False → True."
+    },
+    {
+      "order": 4,
+      "text": "True and True нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "1",
+      "choice_c": "None",
+      "choice_d": "True",
+      "correct_answer": "D",
+      "explanation": "Екі операнд та ақиқат."
+    },
+    {
+      "order": 5,
+      "text": "True and False нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "True",
+      "choice_c": "0 емес",
+      "choice_d": "Қате",
+      "correct_answer": "A",
+      "explanation": "and үшін екі жақ та True болуы керек."
+    },
+    {
+      "order": 6,
+      "text": "False or True нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "True",
+      "choice_c": "None",
+      "choice_d": "Қате",
+      "correct_answer": "B",
+      "explanation": "or кемінде бір True болса True береді."
+    },
+    {
+      "order": 7,
+      "text": "not False нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "0",
+      "choice_c": "True",
+      "choice_d": "None",
+      "correct_answer": "C",
+      "explanation": "not жалған мәнді ақиқатқа айналдырады."
+    },
+    {
+      "order": 8,
+      "text": "(5 > 2) and (3 < 4) нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "5",
+      "choice_c": "4",
+      "choice_d": "True",
+      "correct_answer": "D",
+      "explanation": "Екі салыстыру да True."
+    },
+    {
+      "order": 9,
+      "text": "(5 < 2) or (3 < 4) нәтижесі қандай?",
+      "choice_a": "True",
+      "choice_b": "False",
+      "choice_c": "2",
+      "choice_d": "Қате",
+      "correct_answer": "A",
+      "explanation": "Бірінші шарт False, екіншісі True — or нәтижесі True."
+    },
+    {
+      "order": 10,
+      "text": "(5 > 2) and (3 > 4) нәтижесі қандай?",
+      "choice_a": "True",
+      "choice_b": "False",
+      "choice_c": "3",
+      "choice_d": "Қате",
+      "correct_answer": "B",
+      "explanation": "Екінші шарт False болғандықтан and нәтижесі False."
+    },
+    {
+      "order": 11,
+      "text": "Жас 12 мен 18 аралығында ма деп тексерудің бір үлгісі қайсы?",
+      "choice_a": "age = 12..18",
+      "choice_b": "age in 12 < 18",
+      "choice_c": "12 <= age <= 18",
+      "choice_d": "12 and age and 18",
+      "correct_answer": "C",
+      "explanation": "Python тізбекті салыстыруды қолдайды."
+    },
+    {
+      "order": 12,
+      "text": "if age >= 18 and has_ticket: шарты қашан орындалады?",
+      "choice_a": "Екі шарттың бірі болса",
+      "choice_b": "Тек билет болмаса",
+      "choice_c": "Жасы 18-ден кіші болса",
+      "choice_d": "Жасы 18-ден кем емес және билеті бар кезде",
+      "correct_answer": "D",
+      "explanation": "and екі шарттың да ақиқат болуын талап етеді."
+    },
+    {
+      "order": 13,
+      "text": "not (True or False) нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "True",
+      "choice_c": "None",
+      "choice_d": "Қате",
+      "correct_answer": "A",
+      "explanation": "Алдымен or → True, содан кейін not → False."
+    },
+    {
+      "order": 14,
+      "text": "Қысқа тұйықталу (short-circuit) деген не?",
+      "choice_a": "Компьютердің өшуі",
+      "choice_b": "Нәтиже белгілі болса, қалған бөлікті есептемеу",
+      "choice_c": "Циклдің шексіз жүруі",
+      "choice_d": "Айнымалыны жою",
+      "correct_answer": "B",
+      "explanation": "and/or нәтижені алдын ала анықтағанда оң жақ өрнекке өтпеуі мүмкін."
+    },
+    {
+      "order": 15,
+      "text": "0 and 10 өрнегінің нәтижесі қандай?",
+      "choice_a": "10",
+      "choice_b": "True",
+      "choice_c": "0",
+      "choice_d": "False міндетті түрде",
+      "correct_answer": "C",
+      "explanation": "and алғашқы жалған мәнді қайтара алады; 0 жалған мән."
+    },
+    {
+      "order": 16,
+      "text": "'' or 'Python' өрнегі нені қайтарады?",
+      "choice_a": "''",
+      "choice_b": "True",
+      "choice_c": "False",
+      "choice_d": "'Python'",
+      "correct_answer": "D",
+      "explanation": "Бос жол жалған, сондықтан or екінші мәнді қайтарады."
+    },
+    {
+      "order": 17,
+      "text": "Логикалық операторлар қайда жиі қолданылады?",
+      "choice_a": "Шарттарды біріктіруде",
+      "choice_b": "Файлды ашуда ғана",
+      "choice_c": "Тек санды дөңгелектеуде",
+      "choice_d": "Сурет өлшемін өзгерту",
+      "correct_answer": "A",
+      "explanation": "Бірнеше талапты бір шартқа біріктіруге болады."
+    },
+    {
+      "order": 18,
+      "text": "True or False and False өрнегі қандай нәтиже береді?",
+      "choice_a": "False",
+      "choice_b": "True",
+      "choice_c": "None",
+      "choice_d": "Қате",
+      "correct_answer": "B",
+      "explanation": "and алдымен есептеледі: False; True or False → True."
+    },
+    {
+      "order": 19,
+      "text": "not 5 > 3 өрнегі қалай түсіндіріледі?",
+      "choice_a": "(not 5) > 3",
+      "choice_b": "5 > (not 3)",
+      "choice_c": "not (5 > 3), нәтижесі False",
+      "choice_d": "True",
+      "correct_answer": "C",
+      "explanation": "not салыстыру нәтижесін кері аударады."
+    },
+    {
+      "order": 20,
+      "text": "Екі шарттың екеуі де жалған болуы керек болса, қай өрнек қолайлы?",
+      "choice_a": "a or b",
+      "choice_b": "a and b",
+      "choice_c": "not (a and b)",
+      "choice_d": "not a and not b",
+      "correct_answer": "D",
+      "explanation": "not a және not b екі шарттың да жалған болуын талап етеді."
+    }
+  ],
+  "while": [
+    {
+      "order": 1,
+      "text": "while циклі қашан қайталанады?",
+      "choice_a": "Шарты True болғанша",
+      "choice_b": "Тек бір рет",
+      "choice_c": "Шарты False болғанша",
+      "choice_d": "Файл ашылғанша",
+      "correct_answer": "A",
+      "explanation": "while алдымен шартты тексеріп, True болса блокты орындайды."
+    },
+    {
+      "order": 2,
+      "text": "while циклінің шартынан кейін не қойылады?",
+      "choice_a": ";",
+      "choice_b": ":",
+      "choice_c": ".",
+      "choice_d": ",",
+      "correct_answer": "B",
+      "explanation": "Цикл блогы қос нүктеден кейін басталады."
+    },
+    {
+      "order": 3,
+      "text": "Циклде санағышты арттырудың мысалы қайсы?",
+      "choice_a": "count == 1",
+      "choice_b": "count =+",
+      "choice_c": "count += 1",
+      "choice_d": "count > 1",
+      "correct_answer": "C",
+      "explanation": "+= 1 мәнді біреуге арттырады."
+    },
+    {
+      "order": 4,
+      "text": "Шарт ешқашан False болмаса не болуы мүмкін?",
+      "choice_a": "Цикл бірден тоқтайды",
+      "choice_b": "Файл жабылады",
+      "choice_c": "Бағдарлама компиляцияланады",
+      "choice_d": "Шексіз цикл",
+      "correct_answer": "D",
+      "explanation": "Өзгермейтін True шарт циклді тоқтаусыз қайталатады."
+    },
+    {
+      "order": 5,
+      "text": "while False: блогы орындала ма?",
+      "choice_a": "Жоқ",
+      "choice_b": "Иә",
+      "choice_c": "Екі рет",
+      "choice_d": "Тек соңғы жолы",
+      "correct_answer": "A",
+      "explanation": "Шарт бастапқыда False болғандықтан цикл денесі орындалмайды."
+    },
+    {
+      "order": 6,
+      "text": "break командасы не істейді?",
+      "choice_a": "Келесі айналымды өткізеді",
+      "choice_b": "Циклден бірден шығады",
+      "choice_c": "Циклді қайта бастайды",
+      "choice_d": "Айнымалыны жояды",
+      "correct_answer": "B",
+      "explanation": "break ең жақын циклді тоқтатады."
+    },
+    {
+      "order": 7,
+      "text": "continue командасы не істейді?",
+      "choice_a": "Бағдарламаны аяқтайды",
+      "choice_b": "Циклден толық шығады",
+      "choice_c": "Келесі айналымға өтеді",
+      "choice_d": "Шартты True етеді",
+      "correct_answer": "C",
+      "explanation": "continue ағымдағы айналымның қалған бөлігін өткізіп, циклді жалғастырады."
+    },
+    {
+      "order": 8,
+      "text": "x = 1; while x <= 3: print(x); x += 1 қандай сандар шығарады?",
+      "choice_a": "1, 2, 3, 4",
+      "choice_b": "0, 1, 2",
+      "choice_c": "Тек 1",
+      "choice_d": "1, 2, 3",
+      "correct_answer": "D",
+      "explanation": "x 1-ден басталып, 3-ке дейін басылады; кейін 4 болғанда тоқтайды."
+    },
+    {
+      "order": 9,
+      "text": "while циклінде айнымалыны жаңартудың себебі қандай?",
+      "choice_a": "Шарттың бір кезде тоқтауына мүмкіндік беру",
+      "choice_b": "Қаріпті өзгерту",
+      "choice_c": "Файл көлемін азайту",
+      "choice_d": "Модуль импорттау",
+      "correct_answer": "A",
+      "explanation": "Санағыш өзгермесе, цикл шексіз қалуы мүмкін."
+    },
+    {
+      "order": 10,
+      "text": "while True: циклін қалай қауіпсіз тоқтатуға болады?",
+      "choice_a": "Тек print арқылы",
+      "choice_b": "Қажет кезде break қолдану",
+      "choice_c": "Тек комментариймен",
+      "choice_d": "input міндетті түрде",
+      "correct_answer": "B",
+      "explanation": "break шарт орындалған кезде циклден шығарады."
+    },
+    {
+      "order": 11,
+      "text": "while циклі қай жағдайда ыңғайлы?",
+      "choice_a": "Тек нақты 5 рет қайталау керек болса",
+      "choice_b": "Тек тізімді сұрыптауда",
+      "choice_c": "Қайталау саны алдын ала белгісіз болғанда",
+      "choice_d": "Тек класс жариялауда",
+      "correct_answer": "C",
+      "explanation": "while көбіне шартқа тәуелді қайталауда қолданылады."
+    },
+    {
+      "order": 12,
+      "text": "n = 3; while n > 0: n -= 1. Цикл неше рет орындалады?",
+      "choice_a": "2 рет",
+      "choice_b": "4 рет",
+      "choice_c": "Шексіз",
+      "choice_d": "3 рет",
+      "correct_answer": "D",
+      "explanation": "n мәндері 3, 2, 1 болғанда дене орындалып, 0-де тоқтайды."
+    },
+    {
+      "order": 13,
+      "text": "while ішінде break қолдану үшін break-ті қайда жазамыз?",
+      "choice_a": "Цикл денесінің ішінде",
+      "choice_b": "Циклден тыс міндетті",
+      "choice_c": "Импорт жолында",
+      "choice_d": "Тек комментарийде",
+      "correct_answer": "A",
+      "explanation": "break тиісті циклге қатысты блок ішінде тұруы керек."
+    },
+    {
+      "order": 14,
+      "text": "while циклінің денесі қандай шегініспен жазылады?",
+      "choice_a": "Шегініссіз",
+      "choice_b": "Бірдей шегініспен",
+      "choice_c": "Әр жол әртүрлі",
+      "choice_d": "Тек тырнақша ішінде",
+      "correct_answer": "B",
+      "explanation": "Python цикл блогын шегініспен анықтайды."
+    },
+    {
+      "order": 15,
+      "text": "while сан < 10: шартында сан 10-ға тең болса цикл жалғаса ма?",
+      "choice_a": "Иә",
+      "choice_b": "Тек екі рет",
+      "choice_c": "Жоқ",
+      "choice_d": "Тек сан жұп болса",
+      "correct_answer": "C",
+      "explanation": "10 < 10 — False."
+    },
+    {
+      "order": 16,
+      "text": "Мына циклде x=0; while x<3: x+=1; print(x). Қанша рет басылады?",
+      "choice_a": "0, 1, 2",
+      "choice_b": "1, 2",
+      "choice_c": "3 қана",
+      "choice_d": "1, 2, 3",
+      "correct_answer": "D",
+      "explanation": "Әр айналымда x біреуге өсіп, цикл ішінде басылады."
+    },
+    {
+      "order": 17,
+      "text": "while циклі шартын қашан тексереді?",
+      "choice_a": "Әр айналымның басында",
+      "choice_b": "Тек ең соңында",
+      "choice_c": "Бағдарлама басталғанда бір рет қана",
+      "choice_d": "Әрқашан тексере бермейді",
+      "correct_answer": "A",
+      "explanation": "while итерацияға дейін шарттың ақиқаттығын тексереді."
+    },
+    {
+      "order": 18,
+      "text": "Қолданушы 'stop' жазғанша сөз сұрайтын циклге қайсысы жарайды?",
+      "choice_a": "class",
+      "choice_b": "while",
+      "choice_c": "import",
+      "choice_d": "return",
+      "correct_answer": "B",
+      "explanation": "Енгізу мәні белгілі бір шартқа жеткенше қайталанады."
+    },
+    {
+      "order": 19,
+      "text": "while циклі ішінде шартқа әсер ететін мәнді өзгертпесек, қандай қауіп бар?",
+      "choice_a": "Автоматты аяқталу",
+      "choice_b": "Тізімнің өсуі",
+      "choice_c": "Шексіз қайталану",
+      "choice_d": "Типтің өзгеруі",
+      "correct_answer": "C",
+      "explanation": "Шарт ақиқат күйінде қала берсе цикл тоқтамайды."
+    },
+    {
+      "order": 20,
+      "text": "while циклінен кейінгі код қашан орындалады?",
+      "choice_a": "Циклдің әр басында",
+      "choice_b": "Тек break болмаса ешқашан",
+      "choice_c": "Шарт True болғанда ғана",
+      "choice_d": "Цикл аяқталғаннан кейін",
+      "correct_answer": "D",
+      "explanation": "Цикл тоқтаған соң басқару келесі шегініс деңгейіндегі кодқа өтеді."
+    }
+  ],
+  "for": [
+    {
+      "order": 1,
+      "text": "for циклі не үшін қолданылады?",
+      "choice_a": "Тізбек элементтерін қайталап өту үшін",
+      "choice_b": "Файлды жою үшін",
+      "choice_c": "Шарт жариялау үшін",
+      "choice_d": "Класс құру үшін",
+      "correct_answer": "A",
+      "explanation": "for iterable ішіндегі элементтерді біртіндеп алады."
+    },
+    {
+      "order": 2,
+      "text": "range(5) қандай сандарды береді?",
+      "choice_a": "1, 2, 3, 4, 5",
+      "choice_b": "0, 1, 2, 3, 4",
+      "choice_c": "0, 1, 2, 3, 4, 5",
+      "choice_d": "5 қана",
+      "correct_answer": "B",
+      "explanation": "range(5) 0-ден басталып, 5-ке жетпей тоқтайды."
+    },
+    {
+      "order": 3,
+      "text": "range(2, 6) қандай сандарды береді?",
+      "choice_a": "1, 2, 3, 4, 5, 6",
+      "choice_b": "2, 3, 4, 5, 6",
+      "choice_c": "2, 3, 4, 5",
+      "choice_d": "0, 1, 2, 3, 4, 5",
+      "correct_answer": "C",
+      "explanation": "range(start, stop) stop мәнін қоспайды."
+    },
+    {
+      "order": 4,
+      "text": "range(1, 10, 2) қандай тізбек береді?",
+      "choice_a": "1, 2, 3, 4, 5, 6, 7, 8, 9",
+      "choice_b": "2, 4, 6, 8, 10",
+      "choice_c": "1, 10, 2",
+      "choice_d": "1, 3, 5, 7, 9",
+      "correct_answer": "D",
+      "explanation": "Үшінші аргумент қадамды 2 деп белгілейді."
+    },
+    {
+      "order": 5,
+      "text": "for әрпі in 'күн': циклі неше рет айналады?",
+      "choice_a": "3 рет",
+      "choice_b": "1 рет",
+      "choice_c": "2 рет",
+      "choice_d": "4 рет",
+      "correct_answer": "A",
+      "explanation": "Жолда үш таңба бар: к, ү, н."
+    },
+    {
+      "order": 6,
+      "text": "for x in [2, 4, 6]: print(x) неше жол шығарады?",
+      "choice_a": "2",
+      "choice_b": "3",
+      "choice_c": "4",
+      "choice_d": "6",
+      "correct_answer": "B",
+      "explanation": "Тізімде үш элемент бар, цикл әр элементке бір рет орындалады."
+    },
+    {
+      "order": 7,
+      "text": "range(3) неге 3 санын қоспайды?",
+      "choice_a": "3 саны Python-да жоқ",
+      "choice_b": "range тек жұп сан береді",
+      "choice_c": "Аяқталу шекарасы stop мәнін қоспайды",
+      "choice_d": "Бұл қате",
+      "correct_answer": "C",
+      "explanation": "range соңғы шекараға жетпей тоқтайды."
+    },
+    {
+      "order": 8,
+      "text": "for циклі ішінде break не істейді?",
+      "choice_a": "Келесі айналымға өтеді",
+      "choice_b": "Барлық мәнді қосады",
+      "choice_c": "Циклді кері жүргізеді",
+      "choice_d": "Циклді тоқтатады",
+      "correct_answer": "D",
+      "explanation": "break циклден бірден шығады."
+    },
+    {
+      "order": 9,
+      "text": "for циклі ішінде continue не істейді?",
+      "choice_a": "Ағымдағы айналымның қалғанын өткізіп, келесісіне өтеді",
+      "choice_b": "Циклден шығады",
+      "choice_c": "Бағдарламаны жабады",
+      "choice_d": "Тізімге элемент қосады",
+      "correct_answer": "A",
+      "explanation": "continue келесі итерацияны бастайды."
+    },
+    {
+      "order": 10,
+      "text": "Қай жазылым дұрыс?",
+      "choice_a": "for (item; items)",
+      "choice_b": "for item in items:",
+      "choice_c": "foreach item: items",
+      "choice_d": "loop item in items",
+      "correct_answer": "B",
+      "explanation": "Python for синтаксисі: for айнымалы in iterable:."
+    },
+    {
+      "order": 11,
+      "text": "range(1, 5) ұзындығы қандай?",
+      "choice_a": "5",
+      "choice_b": "3",
+      "choice_c": "4",
+      "choice_d": "1",
+      "correct_answer": "C",
+      "explanation": "Ол 1, 2, 3, 4 мәндерін береді."
+    },
+    {
+      "order": 12,
+      "text": "Код: for i in range(3): print('Hi'). 'Hi' неше рет шығады?",
+      "choice_a": "2 рет",
+      "choice_b": "4 рет",
+      "choice_c": "1 рет",
+      "choice_d": "3 рет",
+      "correct_answer": "D",
+      "explanation": "range(3) үш итерация жасайды."
+    },
+    {
+      "order": 13,
+      "text": "for циклі тізім элементтерін қандай ретпен өтеді?",
+      "choice_a": "Тізімдегі ретімен",
+      "choice_b": "Кездейсоқ",
+      "choice_c": "Әрқашан кері",
+      "choice_d": "Тек соңғысын",
+      "correct_answer": "A",
+      "explanation": "Кәдімгі list үшін for элементтерді сақтау ретімен алады."
+    },
+    {
+      "order": 14,
+      "text": "enumerate() функциясы for ішінде не береді?",
+      "choice_a": "Тек элемент санын",
+      "choice_b": "Индекс пен элемент жұбын",
+      "choice_c": "Тек тізім ұзындығын",
+      "choice_d": "Кездейсоқ индекс",
+      "correct_answer": "B",
+      "explanation": "enumerate(iterable) индекс пен мәнді бірге береді."
+    },
+    {
+      "order": 15,
+      "text": "sum([1, 2, 3]) нәтижесі қандай?",
+      "choice_a": "123",
+      "choice_b": "3",
+      "choice_c": "6",
+      "choice_d": "5",
+      "correct_answer": "C",
+      "explanation": "sum сандық элементтердің қосындысын береді."
+    },
+    {
+      "order": 16,
+      "text": "for i in range(5, 0, -1) қандай ретпен жүреді?",
+      "choice_a": "1, 2, 3, 4, 5",
+      "choice_b": "5, 0",
+      "choice_c": "5, 4, 3, 2, 1, 0",
+      "choice_d": "5, 4, 3, 2, 1",
+      "correct_answer": "D",
+      "explanation": "Қадам -1, stop=0 шекарасы қосылмайды."
+    },
+    {
+      "order": 17,
+      "text": "Циклде элементтерді уақытша сақтайтын атауды кім анықтайды?",
+      "choice_a": "Бағдарламашы",
+      "choice_b": "Python кездейсоқ таңдайды",
+      "choice_c": "Тек range анықтайды",
+      "choice_d": "Компьютер пайдаланушысы міндетті",
+      "correct_answer": "A",
+      "explanation": "for x in ... ішіндегі x атауын өзіміз таңдаймыз."
+    },
+    {
+      "order": 18,
+      "text": "for циклі қай жағдайда while-дан ыңғайлы?",
+      "choice_a": "Шарт белгісіз және өзгеруі керек кезде ғана",
+      "choice_b": "Өтетін элементтер немесе қайталау аралығы белгілі болса",
+      "choice_c": "Цикл мүлде керек болмаса",
+      "choice_d": "Тек файл ашқанда",
+      "correct_answer": "B",
+      "explanation": "for iterable ішіндегі элементтерді өтуге ыңғайлы."
+    },
+    {
+      "order": 19,
+      "text": "for i in range(2): print(i) не шығарады?",
+      "choice_a": "1 және 2",
+      "choice_b": "0, 1, 2",
+      "choice_c": "0 және 1",
+      "choice_d": "2 ғана",
+      "correct_answer": "C",
+      "explanation": "range(2) 0 мен 1 мәндерін береді."
+    },
+    {
+      "order": 20,
+      "text": "for циклі аяқталғаннан кейін бағдарлама не істейді?",
+      "choice_a": "Әрқашан қайта басталады",
+      "choice_b": "Компьютерді өшіреді",
+      "choice_c": "Барлық айнымалыны жояды",
+      "choice_d": "Циклден кейінгі келесі команданы орындайды",
+      "correct_answer": "D",
+      "explanation": "Итерация біткен соң басқару циклден кейінгі кодқа өтеді."
+    }
+  ],
+  "list": [
+    {
+      "order": 1,
+      "text": "Python тізімі қандай жақшамен жазылады?",
+      "choice_a": "Квадрат жақша []",
+      "choice_b": "Дөңгелек жақша ()",
+      "choice_c": "Фигуралы жақша {}",
+      "choice_d": "Бұрышты жақша <>",
+      "correct_answer": "A",
+      "explanation": "list элементтері квадрат жақша ішінде беріледі."
+    },
+    {
+      "order": 2,
+      "text": "Тізімнің бірінші элементінің индексі қандай?",
+      "choice_a": "1",
+      "choice_b": "0",
+      "choice_c": "-1",
+      "choice_d": "10",
+      "correct_answer": "B",
+      "explanation": "Python тізімдерінде индекстеу нөлден басталады."
+    },
+    {
+      "order": 3,
+      "text": "Тізім соңына элемент қосатын әдіс қайсы?",
+      "choice_a": "add_end()",
+      "choice_b": "insert_last()",
+      "choice_c": "append()",
+      "choice_d": "push_back()",
+      "correct_answer": "C",
+      "explanation": "append(value) тізімнің соңына бір элемент қосады."
+    },
+    {
+      "order": 4,
+      "text": "len([4, 5, 6]) нәтижесі қандай?",
+      "choice_a": "2",
+      "choice_b": "6",
+      "choice_c": "456",
+      "choice_d": "3",
+      "correct_answer": "D",
+      "explanation": "len() тізімдегі элемент санын қайтарады."
+    },
+    {
+      "order": 5,
+      "text": "[10, 20, 30][1] нәтижесі қандай?",
+      "choice_a": "20",
+      "choice_b": "10",
+      "choice_c": "30",
+      "choice_d": "1",
+      "correct_answer": "A",
+      "explanation": "Индекс 1 — екінші элемент."
+    },
+    {
+      "order": 6,
+      "text": "pop() әдісі әдетте не істейді?",
+      "choice_a": "Барлық элементті сұрыптайды",
+      "choice_b": "Соңғы элементті алып, оны қайтарады",
+      "choice_c": "Тізімді босатады",
+      "choice_d": "Жаңа тізім жасайды",
+      "correct_answer": "B",
+      "explanation": "Аргументсіз pop() соңғы элементті алып тастайды."
+    },
+    {
+      "order": 7,
+      "text": "remove(5) әдісі не істейді?",
+      "choice_a": "5-индекстегі элементті міндетті жояды",
+      "choice_b": "Тізімге 5 қосады",
+      "choice_c": "Мәні 5 болатын алғашқы элементті жояды",
+      "choice_d": "Тізімді көшіреді",
+      "correct_answer": "C",
+      "explanation": "remove(value) берілген мәннің бірінші кездесуін жояды."
+    },
+    {
+      "order": 8,
+      "text": "insert(1, 'A') не істейді?",
+      "choice_a": "1 мәнін 'A' индексіне қояды",
+      "choice_b": "'A'-ны соңына қосады",
+      "choice_c": "Тізімді жояды",
+      "choice_d": "'A' мәнін 1-индекске енгізеді",
+      "correct_answer": "D",
+      "explanation": "insert(index, value) элементті көрсетілген орынға енгізеді."
+    },
+    {
+      "order": 9,
+      "text": "Тізімнің соңғы элементіне теріс индекспен қалай жетеміз?",
+      "choice_a": "-1",
+      "choice_b": "0",
+      "choice_c": "1",
+      "choice_d": "-0",
+      "correct_answer": "A",
+      "explanation": "-1 соңғы элементті білдіреді."
+    },
+    {
+      "order": 10,
+      "text": "[1, 2] + [3] нәтижесі қандай?",
+      "choice_a": "[1, 2, 3, 4]",
+      "choice_b": "[1, 2, 3]",
+      "choice_c": "[4, 2]",
+      "choice_d": "Қате",
+      "correct_answer": "B",
+      "explanation": "+ екі тізімді біріктіреді."
+    },
+    {
+      "order": 11,
+      "text": "Тізімде мән бар-жоғын тексеретін оператор қайсы?",
+      "choice_a": "has",
+      "choice_b": "exists",
+      "choice_c": "in",
+      "choice_d": "contains() тек оператор",
+      "correct_answer": "C",
+      "explanation": "x in list True не False береді."
+    },
+    {
+      "order": 12,
+      "text": "Тізім элементтерін өсу ретімен орналастыру әдісі қайсы?",
+      "choice_a": "order()",
+      "choice_b": "arrange()",
+      "choice_c": "sorted_in()",
+      "choice_d": "sort()",
+      "correct_answer": "D",
+      "explanation": "list.sort() тізімді орнында сұрыптайды."
+    },
+    {
+      "order": 13,
+      "text": "a = [1, 2, 3]; a[0] = 9 болғаннан кейін тізім қандай?",
+      "choice_a": "[9, 2, 3]",
+      "choice_b": "[1, 2, 3, 9]",
+      "choice_c": "[1, 9, 3]",
+      "choice_d": "Қате",
+      "correct_answer": "A",
+      "explanation": "Индекс 0-дегі элемент 9-ға ауысады."
+    },
+    {
+      "order": 14,
+      "text": "Тізімнің алғашқы екі элементін алу үшін қай slice жарайды?",
+      "choice_a": "items[2:]",
+      "choice_b": "items[:2]",
+      "choice_c": "items[-2:]",
+      "choice_d": "items[1:2]",
+      "correct_answer": "B",
+      "explanation": "[:2] индекстер 0 және 1 элементтерін алады."
+    },
+    {
+      "order": 15,
+      "text": "extend([3, 4]) әдісі не істейді?",
+      "choice_a": "Ішіне бір тізім ретінде қосады",
+      "choice_b": "Тізімді өшіреді",
+      "choice_c": "Екі элементті тізімнің соңына жеке-жеке қосады",
+      "choice_d": "Тек ұзындығын қайтарады",
+      "correct_answer": "C",
+      "explanation": "extend iterable элементтерін тізімге таратып қосады."
+    },
+    {
+      "order": 16,
+      "text": "Тізім бос па екенін тексерудің мысалы қайсы?",
+      "choice_a": "if items == empty:",
+      "choice_b": "if items is blank:",
+      "choice_c": "if len is items:",
+      "choice_d": "if not items:",
+      "correct_answer": "D",
+      "explanation": "Бос тізім логикалық контексте False."
+    },
+    {
+      "order": 17,
+      "text": "Тізімнің көшірмесін жасау әдістерінің бірі қайсы?",
+      "choice_a": "items.copy()",
+      "choice_b": "items.clone_all()",
+      "choice_c": "copy.items()",
+      "choice_d": "items.duplicate()",
+      "correct_answer": "A",
+      "explanation": "copy() үстірт көшірме қайтарады."
+    },
+    {
+      "order": 18,
+      "text": "Қай әдіс тізімдегі элементтер санын емес, белгілі мәннің индексін табады?",
+      "choice_a": "count()",
+      "choice_b": "index()",
+      "choice_c": "len()",
+      "choice_d": "sum()",
+      "correct_answer": "B",
+      "explanation": "index(value) мәннің бірінші индексін қайтарады."
+    },
+    {
+      "order": 19,
+      "text": "[1, 2, 2, 3].count(2) нәтижесі қандай?",
+      "choice_a": "1",
+      "choice_b": "3",
+      "choice_c": "2",
+      "choice_d": "4",
+      "correct_answer": "C",
+      "explanation": "2 саны тізімде екі рет кездеседі."
+    },
+    {
+      "order": 20,
+      "text": "Тізім элементтерін циклмен шығару үшін қайсысы дұрыс?",
+      "choice_a": "while item of items",
+      "choice_b": "print(items for)",
+      "choice_c": "foreach(items)",
+      "choice_d": "for item in items: print(item)",
+      "correct_answer": "D",
+      "explanation": "for цикл тізім элементтерін бірінен соң бірін алады."
+    }
+  ],
+  "tuple": [
+    {
+      "order": 1,
+      "text": "Tuple дегеніміз не?",
+      "choice_a": "Өзгермейтін реттелген жинақ",
+      "choice_b": "Кілт-мән сөздігі",
+      "choice_c": "Қайталанбайтын жиын",
+      "choice_d": "Тек бүтін сандар",
+      "correct_answer": "A",
+      "explanation": "Кортеж элементтері жасалғаннан кейін өзгертілмейді."
+    },
+    {
+      "order": 2,
+      "text": "Кортежді жазудың кең тараған түрі қандай?",
+      "choice_a": "[1, 2, 3]",
+      "choice_b": "(1, 2, 3)",
+      "choice_c": "{1: 2, 3: 4}",
+      "choice_d": "<1, 2, 3>",
+      "correct_answer": "B",
+      "explanation": "Кортеж көбіне дөңгелек жақшамен жазылады."
+    },
+    {
+      "order": 3,
+      "text": "Кортеждің элементін кейін қайта тағайындауға бола ма?",
+      "choice_a": "Иә, әрқашан",
+      "choice_b": "Тек соңғысын",
+      "choice_c": "Жоқ",
+      "choice_d": "Тек сан болса",
+      "correct_answer": "C",
+      "explanation": "Tuple immutable, элементтерін орнында өзгерту мүмкін емес."
+    },
+    {
+      "order": 4,
+      "text": "(5,) не үшін үтірмен жазылады?",
+      "choice_a": "Санның бөлшегін белгілеу үшін",
+      "choice_b": "Комментарий жасау үшін",
+      "choice_c": "Сөздік құру үшін",
+      "choice_d": "Бір элементті tuple екенін көрсету үшін",
+      "correct_answer": "D",
+      "explanation": "(5) — жай int, ал (5,) — бір элементті tuple."
+    },
+    {
+      "order": 5,
+      "text": "(10, 20, 30)[0] нәтижесі қандай?",
+      "choice_a": "10",
+      "choice_b": "20",
+      "choice_c": "30",
+      "choice_d": "0",
+      "correct_answer": "A",
+      "explanation": "Индекс 0 — бірінші элемент."
+    },
+    {
+      "order": 6,
+      "text": "Кортеж ұзындығын табатын функция қайсы?",
+      "choice_a": "size()",
+      "choice_b": "len()",
+      "choice_c": "count_all()",
+      "choice_d": "tuple_len()",
+      "correct_answer": "B",
+      "explanation": "len(tuple) элемент санын береді."
+    },
+    {
+      "order": 7,
+      "text": "Tuple ішінен белгілі мән санын табатын әдіс қайсы?",
+      "choice_a": "append()",
+      "choice_b": "add()",
+      "choice_c": "count()",
+      "choice_d": "push()",
+      "correct_answer": "C",
+      "explanation": "count(value) мәннің неше рет кездесетінін санайды."
+    },
+    {
+      "order": 8,
+      "text": "Tuple ішіндегі мәннің индексін табатын әдіс қайсы?",
+      "choice_a": "find_index()",
+      "choice_b": "position()",
+      "choice_c": "get()",
+      "choice_d": "index()",
+      "correct_answer": "D",
+      "explanation": "index(value) бірінші кездесудің индексін қайтарады."
+    },
+    {
+      "order": 9,
+      "text": "a, b = (1, 2) жазуы қалай аталады?",
+      "choice_a": "Кортежді тарқату (unpacking)",
+      "choice_b": "Сұрыптау",
+      "choice_c": "Көбейту",
+      "choice_d": "Импорттау",
+      "correct_answer": "A",
+      "explanation": "Unpacking элементтерді жеке айнымалыларға тағайындайды."
+    },
+    {
+      "order": 10,
+      "text": "Кортежді тізімге айналдыру үшін не қолданамыз?",
+      "choice_a": "tuple(my_list)",
+      "choice_b": "list(my_tuple)",
+      "choice_c": "dict(my_tuple)",
+      "choice_d": "set.list(my_tuple)",
+      "correct_answer": "B",
+      "explanation": "list() iterable мәнді тізімге түрлендіреді."
+    },
+    {
+      "order": 11,
+      "text": "Кортежді сөздік кілті ретінде қолдануға бола ма?",
+      "choice_a": "Ешқашан",
+      "choice_b": "Тек бос tuple",
+      "choice_c": "Иә, ішінде өзгермейтін хэштелетін мәндер болса",
+      "choice_d": "Тек бір сан болса",
+      "correct_answer": "C",
+      "explanation": "Tuple хэштелетін элементтерден тұрса, dict кілті бола алады."
+    },
+    {
+      "order": 12,
+      "text": "(1, 2) + (3,) нәтижесі қандай?",
+      "choice_a": "(4, 2)",
+      "choice_b": "(1, 2, 3, 3)",
+      "choice_c": "Қате",
+      "choice_d": "(1, 2, 3)",
+      "correct_answer": "D",
+      "explanation": "+ екі кортежді біріктіреді."
+    },
+    {
+      "order": 13,
+      "text": "Кортежді циклмен өтуге бола ма?",
+      "choice_a": "Иә, for қолдануға болады",
+      "choice_b": "Жоқ",
+      "choice_c": "Тек while арқылы",
+      "choice_d": "Тек өзгерткен соң",
+      "correct_answer": "A",
+      "explanation": "Tuple iterable болғандықтан for-пен өтіледі."
+    },
+    {
+      "order": 14,
+      "text": "Кортеж бен тізімнің басты айырмасы қандай?",
+      "choice_a": "Тізім өзгермейді, tuple өзгереді",
+      "choice_b": "Кортеж өзгермейді, тізім өзгертіледі",
+      "choice_c": "Екеуі бірдей",
+      "choice_d": "Tuple тек мәтін сақтайды",
+      "correct_answer": "B",
+      "explanation": "list mutable, tuple immutable."
+    },
+    {
+      "order": 15,
+      "text": "Кортежді бос күйде қалай жасауға болады?",
+      "choice_a": "[]",
+      "choice_b": "{}",
+      "choice_c": "()",
+      "choice_d": "None[]",
+      "correct_answer": "C",
+      "explanation": "Бос tuple — () . Бос {} сөздік жасайды."
+    },
+    {
+      "order": 16,
+      "text": "tuple('cat') нәтижесі қандай?",
+      "choice_a": "('cat') бір элемент",
+      "choice_b": "['cat']",
+      "choice_c": "{'cat'}",
+      "choice_d": "('c', 'a', 't')",
+      "correct_answer": "D",
+      "explanation": "Жол iterable, tuple() әр таңбасын жеке элементке алады."
+    },
+    {
+      "order": 17,
+      "text": "Кортежге жаңа элемент қосу үшін не істеуге болады?",
+      "choice_a": "Жаңа кортеж құру немесе list-ке айналдыру",
+      "choice_b": "append() шақыру",
+      "choice_c": "add() шақыру",
+      "choice_d": "Элементті тікелей өзгерту",
+      "correct_answer": "A",
+      "explanation": "Tuple өзгермейді; жаңа tuple құруға болады."
+    },
+    {
+      "order": 18,
+      "text": "Кортеждің екінші элементіне қалай жетеміз?",
+      "choice_a": "t[2]",
+      "choice_b": "t[1]",
+      "choice_c": "t(1)",
+      "choice_d": "t{1}",
+      "correct_answer": "B",
+      "explanation": "Индекс 1 екінші элементті береді."
+    },
+    {
+      "order": 19,
+      "text": "Қай мәлімдеме дұрыс?",
+      "choice_a": "Кортежде қайталану болмайды",
+      "choice_b": "Tuple тек бір мән сақтайды",
+      "choice_c": "Кортеж қайталанатын мәндерді сақтай алады",
+      "choice_d": "Tuple міндетті түрде сандардан тұрады",
+      "correct_answer": "C",
+      "explanation": "Tuple ішінде бірдей мәндер бірнеше рет бола алады."
+    },
+    {
+      "order": 20,
+      "text": "Tuple-ді функциядан бірнеше мән қайтару үшін қолдануға бола ма?",
+      "choice_a": "Жоқ",
+      "choice_b": "Тек бір сан қайтады",
+      "choice_c": "Тек файлмен",
+      "choice_d": "Иә",
+      "correct_answer": "D",
+      "explanation": "Функция үтірмен бірнеше мән қайтарса, олар tuple ретінде беріледі."
+    }
+  ],
+  "set": [
+    {
+      "order": 1,
+      "text": "Python set қандай жинақ?",
+      "choice_a": "Қайталанбайтын элементтер жиыны",
+      "choice_b": "Индекстелетін өзгермейтін тізім",
+      "choice_c": "Кілт-мән жұбы",
+      "choice_d": "Тек реттелген сандар",
+      "correct_answer": "A",
+      "explanation": "set бірдей элементтердің қайталануын сақтамайды."
+    },
+    {
+      "order": 2,
+      "text": "Жиынды литерал ретінде қалай жазамыз?",
+      "choice_a": "[1, 2, 3]",
+      "choice_b": "{1, 2, 3}",
+      "choice_c": "(1, 2, 3)",
+      "choice_d": "<1, 2, 3>",
+      "correct_answer": "B",
+      "explanation": "Элементтері бар set фигуралы жақшамен жазылады."
+    },
+    {
+      "order": 3,
+      "text": "Бос set қалай жасалады?",
+      "choice_a": "{}",
+      "choice_b": "[]",
+      "choice_c": "set()",
+      "choice_d": "()",
+      "correct_answer": "C",
+      "explanation": "{} бос dict жасайды, бос жиын үшін set() керек."
+    },
+    {
+      "order": 4,
+      "text": "{1, 2, 2, 3} жиынында неше элемент қалады?",
+      "choice_a": "4",
+      "choice_b": "2",
+      "choice_c": "1",
+      "choice_d": "3",
+      "correct_answer": "D",
+      "explanation": "Қайталанатын 2 бір рет қана сақталады."
+    },
+    {
+      "order": 5,
+      "text": "Жиынға жаңа элемент қосатын әдіс қайсы?",
+      "choice_a": "add()",
+      "choice_b": "append()",
+      "choice_c": "insert()",
+      "choice_d": "push()",
+      "correct_answer": "A",
+      "explanation": "set.add(value) жаңа элемент қосады."
+    },
+    {
+      "order": 6,
+      "text": "Екі жиынның бірігу операторы қайсы?",
+      "choice_a": "&",
+      "choice_b": "|",
+      "choice_c": "-",
+      "choice_d": "//",
+      "correct_answer": "B",
+      "explanation": "| екі жиындағы барлық бірегей элементтерді біріктіреді."
+    },
+    {
+      "order": 7,
+      "text": "Екі жиынның қиылысуын табатын оператор қайсы?",
+      "choice_a": "|",
+      "choice_b": "^",
+      "choice_c": "&",
+      "choice_d": "%",
+      "correct_answer": "C",
+      "explanation": "& екі жиында да бар элементтерді қайтарады."
+    },
+    {
+      "order": 8,
+      "text": "A - B жиындық амалы нені береді?",
+      "choice_a": "Екі жиындағы барлық элементті",
+      "choice_b": "Ортақ элементтерді",
+      "choice_c": "Тек B элементтерін",
+      "choice_d": "A-да бар, B-де жоқ элементтерді",
+      "correct_answer": "D",
+      "explanation": "Айырма бірінші жиында ғана болатын элементтерді қалдырады."
+    },
+    {
+      "order": 9,
+      "text": "Set элементтеріне индекс арқылы жетуге бола ма?",
+      "choice_a": "Жоқ",
+      "choice_b": "Иә, индекс 0-ден",
+      "choice_c": "Тек бірінші элементке",
+      "choice_d": "Тек сан болса",
+      "correct_answer": "A",
+      "explanation": "Set индекстелмейді және элемент ретіне сүйенуге болмайды."
+    },
+    {
+      "order": 10,
+      "text": "remove(x) әдісі x жоқ болса не істейді?",
+      "choice_a": "Ештеңе істемейді",
+      "choice_b": "KeyError көтереді",
+      "choice_c": "x қосады",
+      "choice_d": "Жиынды босатады",
+      "correct_answer": "B",
+      "explanation": "remove жоқ элементке қате береді."
+    },
+    {
+      "order": 11,
+      "text": "discard(x) әдісінің remove()-дан айырмасы қандай?",
+      "choice_a": "Әрқашан жиынды жояды",
+      "choice_b": "Тек сан қабылдайды",
+      "choice_c": "Элемент жоқ болса қате бермейді",
+      "choice_d": "Көшірме жасайды",
+      "correct_answer": "C",
+      "explanation": "discard қауіпсіз түрде жоқ элементті елемейді."
+    },
+    {
+      "order": 12,
+      "text": "1 in {1, 2, 3} нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "1",
+      "choice_c": "Қате",
+      "choice_d": "True",
+      "correct_answer": "D",
+      "explanation": "1 жиынның ішінде бар."
+    },
+    {
+      "order": 13,
+      "text": "set([1, 1, 2]) нәтижесі қандай?",
+      "choice_a": "{1, 2}",
+      "choice_b": "[1, 1, 2]",
+      "choice_c": "{1, 1, 2}",
+      "choice_d": "(1, 2)",
+      "correct_answer": "A",
+      "explanation": "set қайталанатын элементтерді біріктіреді."
+    },
+    {
+      "order": 14,
+      "text": "Жиындардың симметриялық айырмасын қай оператор береді?",
+      "choice_a": "&",
+      "choice_b": "^",
+      "choice_c": "|",
+      "choice_d": "==",
+      "correct_answer": "B",
+      "explanation": "^ тек біреуінде ғана бар элементтерді қайтарады."
+    },
+    {
+      "order": 15,
+      "text": "Жиын элементтері міндетті түрде қандай болуы керек?",
+      "choice_a": "Тек list",
+      "choice_b": "Тек dict",
+      "choice_c": "Хэштелетін (өзгертілмейтін) мәндер",
+      "choice_d": "Кез келген өзгеретін объект",
+      "correct_answer": "C",
+      "explanation": "set ішіне хэштелетін объектілер салынады."
+    },
+    {
+      "order": 16,
+      "text": "A <= B жиындар үшін нені білдіреді?",
+      "choice_a": "A мен B тең емес",
+      "choice_b": "A мен B бірігуі",
+      "choice_c": "B бос",
+      "choice_d": "A — B жиынының ішкі жиыны",
+      "correct_answer": "D",
+      "explanation": "<= ішкі жиын қатынасын тексереді."
+    },
+    {
+      "order": 17,
+      "text": "Жиынның барлық элементін тазалайтын әдіс қайсы?",
+      "choice_a": "clear()",
+      "choice_b": "remove_all()",
+      "choice_c": "delete()",
+      "choice_d": "empty()",
+      "correct_answer": "A",
+      "explanation": "clear() жиынның барлық элементін жояды."
+    },
+    {
+      "order": 18,
+      "text": "Екі тізімдегі қайталанбайтын мәндерді алу үшін не қолдануға болады?",
+      "choice_a": "list_a + list_b",
+      "choice_b": "set(list_a) | set(list_b)",
+      "choice_c": "tuple(list_a)",
+      "choice_d": "dict(list_a)",
+      "correct_answer": "B",
+      "explanation": "Екі set-тің бірігуі бірегей мәндерді береді."
+    },
+    {
+      "order": 19,
+      "text": "Жиында элементтер реті туралы қандай тұжырым дұрыс?",
+      "choice_a": "Әрқашан енгізілген ретте",
+      "choice_b": "Әрқашан өсу ретімен",
+      "choice_c": "Индекспен нақты ретке сүйенуге болмайды",
+      "choice_d": "Әрқашан кері ретпен",
+      "correct_answer": "C",
+      "explanation": "Set — реттелмеген жинақ ретінде қарастырылады."
+    },
+    {
+      "order": 20,
+      "text": "Жиын қай тапсырмаға ыңғайлы?",
+      "choice_a": "Элементтерді индекспен өзгерту",
+      "choice_b": "Кілт-мән жұптарын сақтау",
+      "choice_c": "Кодты орындау",
+      "choice_d": "Қайталанбайтын мәндерді сақтау және мүшелікті тексеру",
+      "correct_answer": "D",
+      "explanation": "Set қайталанатын мәндерді жояды және in тексеруі тиімді."
+    }
+  ],
+  "dict": [
+    {
+      "order": 1,
+      "text": "Python dictionary қандай құрылым?",
+      "choice_a": "Кілт-мән жұптарын сақтайды",
+      "choice_b": "Тек элементтер тізбегі",
+      "choice_c": "Қайталанбайтын сандар жиыны",
+      "choice_d": "Өзгермейтін кортеж",
+      "correct_answer": "A",
+      "explanation": "dict деректі key:value жұптары түрінде сақтайды."
+    },
+    {
+      "order": 2,
+      "text": "Сөздіктің элементі қай форматта жазылады?",
+      "choice_a": "'name', 'Aruzhan'",
+      "choice_b": "'name': 'Aruzhan'",
+      "choice_c": "'name' = 'Aruzhan'",
+      "choice_d": "name -> 'Aruzhan'",
+      "correct_answer": "B",
+      "explanation": "Кілт пен мән арасында қос нүкте қолданылады."
+    },
+    {
+      "order": 3,
+      "text": "Сөздік мәнін кілт арқылы алудың үлгісі қайсы?",
+      "choice_a": "student.name()",
+      "choice_b": "student(0)",
+      "choice_c": "student['name']",
+      "choice_d": "student->name",
+      "correct_answer": "C",
+      "explanation": "Кілт квадрат жақша ішінде көрсетіледі."
+    },
+    {
+      "order": 4,
+      "text": "Сөздік кілті қандай болуы керек?",
+      "choice_a": "Міндетті түрде list",
+      "choice_b": "Тек dict",
+      "choice_c": "Кез келген өзгеретін объект",
+      "choice_d": "Хэштелетін мән",
+      "correct_answer": "D",
+      "explanation": "Кілттер хэштелетін болуы керек; мысалы str, int, tuple."
+    },
+    {
+      "order": 5,
+      "text": "d = {'a': 1}; d['b'] = 2 не істейді?",
+      "choice_a": "'b' кілтін 2 мәнімен қосады",
+      "choice_b": "'a' кілтін жояды",
+      "choice_c": "Қате береді",
+      "choice_d": "Сөздікті босатады",
+      "correct_answer": "A",
+      "explanation": "Жаңа кілтке мән тағайындау жұпты қосады."
+    },
+    {
+      "order": 6,
+      "text": "get('age') әдісінің артықшылығы қандай?",
+      "choice_a": "Тек кілтті жояды",
+      "choice_b": "Кілт жоқ болса әдепкі мән бере алады",
+      "choice_c": "Сөздікті сұрыптайды",
+      "choice_d": "Тек int қайтарады",
+      "correct_answer": "B",
+      "explanation": "get(key, default) KeyError-сыз қауіпсіз алуға көмектеседі."
+    },
+    {
+      "order": 7,
+      "text": "keys() әдісі не қайтарады?",
+      "choice_a": "Мәндер көрінісін",
+      "choice_b": "Кілт-мән тізімін",
+      "choice_c": "Кілттер көрінісін",
+      "choice_d": "Тек бірінші кілтті",
+      "correct_answer": "C",
+      "explanation": "keys() сөздіктің кілттерін көрсетеді."
+    },
+    {
+      "order": 8,
+      "text": "values() әдісі не қайтарады?",
+      "choice_a": "Кілттерді",
+      "choice_b": "Кілт-мән жұбын",
+      "choice_c": "Сөздік ұзындығын",
+      "choice_d": "Мәндер көрінісін",
+      "correct_answer": "D",
+      "explanation": "values() барлық мәндерге қол жеткізеді."
+    },
+    {
+      "order": 9,
+      "text": "items() не береді?",
+      "choice_a": "(кілт, мән) жұптарын",
+      "choice_b": "Тек кілттерді",
+      "choice_c": "Тек мәндерді",
+      "choice_d": "Тек индекстерді",
+      "correct_answer": "A",
+      "explanation": "items() әр жұпты tuple ретінде береді."
+    },
+    {
+      "order": 10,
+      "text": "'name' in student сөздігінде нені тексереді?",
+      "choice_a": "'name' мән ретінде бар-жоғын",
+      "choice_b": "'name' кілті бар-жоғын",
+      "choice_c": "Сөздіктің ұзындығын",
+      "choice_d": "Кілттің типін",
+      "correct_answer": "B",
+      "explanation": "in сөздікте әдепкіде кілттерді тексереді."
+    },
+    {
+      "order": 11,
+      "text": "update() әдісі не істейді?",
+      "choice_a": "Сөздікті тек оқиды",
+      "choice_b": "Барлық кілтті өшіреді",
+      "choice_c": "Бір немесе бірнеше кілт-мән жұбын қосады/жаңартады",
+      "choice_d": "Тек мәндерді санайды",
+      "correct_answer": "C",
+      "explanation": "update() басқа mapping не жұптардан ақпаратты біріктіреді."
+    },
+    {
+      "order": 12,
+      "text": "pop('age') әдетте не істейді?",
+      "choice_a": "Кілтті экранға шығарады",
+      "choice_b": "Жаңа кілт қосады",
+      "choice_c": "Сөздікті көшіріп береді",
+      "choice_d": "'age' кілтін жойып, мәнін қайтарады",
+      "correct_answer": "D",
+      "explanation": "pop(key) жұпты алып тастап, мәнін қайтарады."
+    },
+    {
+      "order": 13,
+      "text": "len({'a': 1, 'b': 2}) нәтижесі қандай?",
+      "choice_a": "2",
+      "choice_b": "1",
+      "choice_c": "3",
+      "choice_d": "4",
+      "correct_answer": "A",
+      "explanation": "len() сөздіктегі кілт-мән жұптарының санын береді."
+    },
+    {
+      "order": 14,
+      "text": "Бос сөздік қалай жазылады?",
+      "choice_a": "set()",
+      "choice_b": "{}",
+      "choice_c": "[]",
+      "choice_d": "()",
+      "correct_answer": "B",
+      "explanation": "{} бос dict жасайды."
+    },
+    {
+      "order": 15,
+      "text": "Сөздікте бір кілтті қайта қолдансақ не болады?",
+      "choice_a": "Екі бірдей кілт бөлек сақталады",
+      "choice_b": "Сөздік автоматты жойылады",
+      "choice_c": "Соңғы тағайындалған мәні сақталады",
+      "choice_d": "Қате міндетті",
+      "correct_answer": "C",
+      "explanation": "Кілттер бірегей; қайта тағайындау мәнді жаңартады."
+    },
+    {
+      "order": 16,
+      "text": "for key in d: циклі әдепкіде нені береді?",
+      "choice_a": "Тек мәндерді",
+      "choice_b": "Кілт-мән tuple-дерін",
+      "choice_c": "Индекстерді",
+      "choice_d": "Кілттерді",
+      "correct_answer": "D",
+      "explanation": "Сөздік бойынша тікелей цикл кілттерді өтеді."
+    },
+    {
+      "order": 17,
+      "text": "Сөздікке жаңа кілт қосу үшін не істейміз?",
+      "choice_a": "d['city'] = 'Semey'",
+      "choice_b": "d.append('city')",
+      "choice_c": "d.add('city')",
+      "choice_d": "d.insert('city')",
+      "correct_answer": "A",
+      "explanation": "Кілтке тағайындау жаңа жұп құрады."
+    },
+    {
+      "order": 18,
+      "text": "Кілт жоқ болса default мәнді қайтару үлгісі қайсы?",
+      "choice_a": "d['age', 0]",
+      "choice_b": "d.get('age', 0)",
+      "choice_c": "d.default('age')",
+      "choice_d": "get.d('age')",
+      "correct_answer": "B",
+      "explanation": "get екінші аргументті әдепкі мән ретінде қабылдайды."
+    },
+    {
+      "order": 19,
+      "text": "Сөздік ішіндегі сөздікті қалай атаймыз?",
+      "choice_a": "Жиындық сөздік",
+      "choice_b": "Tuple циклі",
+      "choice_c": "Кірістірілген (nested) сөздік",
+      "choice_d": "Модуль",
+      "correct_answer": "C",
+      "explanation": "Сөздіктің мәні басқа dict болуы мүмкін."
+    },
+    {
+      "order": 20,
+      "text": "Сөздікті кілт бойынша сұрыпталған тізім ретінде алу үшін не қолдануға болады?",
+      "choice_a": "d.sort()",
+      "choice_b": "d.order_keys()",
+      "choice_c": "sort(d.values())",
+      "choice_d": "sorted(d.items())",
+      "correct_answer": "D",
+      "explanation": "sorted() items жұптарын кілт бойынша реттейді."
+    }
+  ],
+  "string": [
+    {
+      "order": 1,
+      "text": "Python-да string дегеніміз не?",
+      "choice_a": "Мәтіндік жол",
+      "choice_b": "Бүтін сан",
+      "choice_c": "Логикалық мән",
+      "choice_d": "Файл нысаны",
+      "correct_answer": "A",
+      "explanation": "str типі мәтінді сақтайды."
+    },
+    {
+      "order": 2,
+      "text": "Жолдың ұзындығын табатын функция қайсы?",
+      "choice_a": "size()",
+      "choice_b": "len()",
+      "choice_c": "count_all()",
+      "choice_d": "length()",
+      "correct_answer": "B",
+      "explanation": "len(text) таңбалар санын береді."
+    },
+    {
+      "order": 3,
+      "text": "lower() әдісі не істейді?",
+      "choice_a": "Бас әріпке айналдырады",
+      "choice_b": "Бос орынды жояды",
+      "choice_c": "Әріптерді кіші әріпке айналдырады",
+      "choice_d": "Жолды бөледі",
+      "correct_answer": "C",
+      "explanation": "lower() жолды кіші әріпке өзгертеді."
+    },
+    {
+      "order": 4,
+      "text": "upper() әдісі не істейді?",
+      "choice_a": "Кіші әріпке",
+      "choice_b": "Жолды кері аударады",
+      "choice_c": "Санды бөледі",
+      "choice_d": "Әріптерді бас әріпке айналдырады",
+      "correct_answer": "D",
+      "explanation": "upper() барлық әріпті бас әріп етеді."
+    },
+    {
+      "order": 5,
+      "text": "strip() әдісінің қызметі қандай?",
+      "choice_a": "Жолдың басы мен соңындағы бос орындарды алып тастау",
+      "choice_b": "Барлық әріпті жою",
+      "choice_c": "Жолды кері жазу",
+      "choice_d": "Сөздерді санау",
+      "correct_answer": "A",
+      "explanation": "strip() шеткі whitespace таңбаларын тазалайды."
+    },
+    {
+      "order": 6,
+      "text": "replace('a', 'o') не істейді?",
+      "choice_a": "a таңбасын өшіреді",
+      "choice_b": "Жолдағы a таңбасын o-ға ауыстырады",
+      "choice_c": "Жолға a қосады",
+      "choice_d": "Жолды бөледі",
+      "correct_answer": "B",
+      "explanation": "replace(old, new) ескі бөлікті жаңасына ауыстырады."
+    },
+    {
+      "order": 7,
+      "text": "split() әдісі не қайтарады?",
+      "choice_a": "Бүтін сан",
+      "choice_b": "Кортеж міндетті түрде",
+      "choice_c": "Жол бөліктерінің тізімін",
+      "choice_d": "Бір символ",
+      "correct_answer": "C",
+      "explanation": "split() жолды бөлгіш бойынша бөліп, list береді."
+    },
+    {
+      "order": 8,
+      "text": "join() әдісі не үшін керек?",
+      "choice_a": "Тізімді сұрыптау",
+      "choice_b": "Санды мәтінге айналдыру",
+      "choice_c": "Жолды кесу",
+      "choice_d": "Жолдар тізімін бөлгішпен біріктіру",
+      "correct_answer": "D",
+      "explanation": "separator.join(iterable) элементтерді бір жолға біріктіреді."
+    },
+    {
+      "order": 9,
+      "text": "'Python'[0] нәтижесі қандай?",
+      "choice_a": "'P'",
+      "choice_b": "'y'",
+      "choice_c": "'n'",
+      "choice_d": "0",
+      "correct_answer": "A",
+      "explanation": "Индекс 0 бірінші таңбаны береді."
+    },
+    {
+      "order": 10,
+      "text": "'Python'[-1] нәтижесі қандай?",
+      "choice_a": "'P'",
+      "choice_b": "'n'",
+      "choice_c": "'o'",
+      "choice_d": "'y'",
+      "correct_answer": "B",
+      "explanation": "-1 жолдың соңғы таңбасын білдіреді."
+    },
+    {
+      "order": 11,
+      "text": "'Python'[1:4] нәтижесі қандай?",
+      "choice_a": "'Pyt'",
+      "choice_b": "'ytho'",
+      "choice_c": "'yth'",
+      "choice_d": "'tho'",
+      "correct_answer": "C",
+      "explanation": "Slice 1-ден басталып, 4-ті қоспай алады."
+    },
+    {
+      "order": 12,
+      "text": "f-string қай белгімен басталады?",
+      "choice_a": "r",
+      "choice_b": "b",
+      "choice_c": "u",
+      "choice_d": "f",
+      "correct_answer": "D",
+      "explanation": "f'...' жолында {expression} мәндері интерполяцияланады."
+    },
+    {
+      "order": 13,
+      "text": "name='Ayan'; f'Сәлем, {name}' нәтижесі қандай?",
+      "choice_a": "Сәлем, Ayan",
+      "choice_b": "Сәлем, {name}",
+      "choice_c": "Ayan Сәлем",
+      "choice_d": "Қате",
+      "correct_answer": "A",
+      "explanation": "f-string жақша ішіндегі айнымалы мәнін мәтінге қосады."
+    },
+    {
+      "order": 14,
+      "text": "'apple'.startswith('ap') нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "True",
+      "choice_c": "'ap'",
+      "choice_d": "2",
+      "correct_answer": "B",
+      "explanation": "startswith жолдың берілген префикспен басталуын тексереді."
+    },
+    {
+      "order": 15,
+      "text": "'file.py'.endswith('.py') нәтижесі қандай?",
+      "choice_a": "False",
+      "choice_b": "'.py'",
+      "choice_c": "True",
+      "choice_d": "6",
+      "correct_answer": "C",
+      "explanation": "endswith жолдың соңғы бөлігіне қарайды."
+    },
+    {
+      "order": 16,
+      "text": "'a,b,c'.split(',') нәтижесі қандай?",
+      "choice_a": "'abc'",
+      "choice_b": "('a,b,c')",
+      "choice_c": "['a,b,c']",
+      "choice_d": "['a', 'b', 'c']",
+      "correct_answer": "D",
+      "explanation": "Үтір бөлгіші бойынша үш бөлікке бөледі."
+    },
+    {
+      "order": 17,
+      "text": "' '.join(['Мен', 'Python']) нәтижесі қандай?",
+      "choice_a": "Мен Python",
+      "choice_b": "МенPython",
+      "choice_c": "Мен, Python",
+      "choice_d": "['Мен', 'Python']",
+      "correct_answer": "A",
+      "explanation": "Бос орын екі сөздің арасына қойылады."
+    },
+    {
+      "order": 18,
+      "text": "Жолды кері индекстеудің мысалы қайсы?",
+      "choice_a": "text[1:1]",
+      "choice_b": "text[::-1]",
+      "choice_c": "text[-1:0]",
+      "choice_d": "reverse(text, 1)",
+      "correct_answer": "B",
+      "explanation": "Қадам -1 болған slice жолды кері қайтарады."
+    },
+    {
+      "order": 19,
+      "text": "Жолдың бірінші әрпін бас әріпке айналдыратын әдіс қайсы?",
+      "choice_a": "upper_first()",
+      "choice_b": "title_all()",
+      "choice_c": "capitalize()",
+      "choice_d": "first()",
+      "correct_answer": "C",
+      "explanation": "capitalize() бірінші таңбаны бас әріпке, қалғанын кіші әріпке келтіреді."
+    },
+    {
+      "order": 20,
+      "text": "Python жолдары өзгертілетін (mutable) тип пе?",
+      "choice_a": "Иә, таңбасын тікелей ауыстыруға болады",
+      "choice_b": "Тек бас әрпі өзгермейді",
+      "choice_c": "Тек бос жол өзгермейді",
+      "choice_d": "Жоқ, str өзгермейтін тип",
+      "correct_answer": "D",
+      "explanation": "str immutable; өзгеріс жаңа жол жасау арқылы орындалады."
+    }
+  ],
+  "functions": [
+    {
+      "order": 1,
+      "text": "Python функциясын жариялайтын кілт сөз қайсы?",
+      "choice_a": "def",
+      "choice_b": "func",
+      "choice_c": "function",
+      "choice_d": "define",
+      "correct_answer": "A",
+      "explanation": "def функцияның атауы мен денесін анықтайды."
+    },
+    {
+      "order": 2,
+      "text": "Функцияны іске қосу қалай аталады?",
+      "choice_a": "Импорттау",
+      "choice_b": "Функцияны шақыру",
+      "choice_c": "Көшіру",
+      "choice_d": "Сұрыптау",
+      "correct_answer": "B",
+      "explanation": "Атауынан кейін жақша қойып, функцияны шақырамыз."
+    },
+    {
+      "order": 3,
+      "text": "return командасы не істейді?",
+      "choice_a": "Циклді ғана жалғастырады",
+      "choice_b": "Модуль жүктейді",
+      "choice_c": "Функциядан мән қайтарады",
+      "choice_d": "Экранды тазартады",
+      "correct_answer": "C",
+      "explanation": "return функция нәтижесін шақырған жерге қайтарады."
+    },
+    {
+      "order": 4,
+      "text": "Функция параметрі дегеніміз не?",
+      "choice_a": "Функция нәтижесінің типі ғана",
+      "choice_b": "Файл жолы",
+      "choice_c": "Цикл саны",
+      "choice_d": "Функция анықтамасында берілетін кіріс атауы",
+      "correct_answer": "D",
+      "explanation": "Параметр функцияға дерек қабылдауға мүмкіндік береді."
+    },
+    {
+      "order": 5,
+      "text": "def greet(): print('Hi') функциясын қалай шақырамыз?",
+      "choice_a": "greet()",
+      "choice_b": "call greet",
+      "choice_c": "def greet",
+      "choice_d": "greet =",
+      "correct_answer": "A",
+      "explanation": "Функция атауынан кейін жақша қойып шақырамыз."
+    },
+    {
+      "order": 6,
+      "text": "Аргумент дегеніміз не?",
+      "choice_a": "Функция атауы",
+      "choice_b": "Функция шақырылғанда берілетін нақты мән",
+      "choice_c": "Кілт сөз",
+      "choice_d": "Комментарий",
+      "correct_answer": "B",
+      "explanation": "Аргумент параметрге берілетін дерек."
+    },
+    {
+      "order": 7,
+      "text": "Функцияда параметрге әдепкі мән берудің үлгісі қайсы?",
+      "choice_a": "def greet(name == 'Дос'):",
+      "choice_b": "def greet('Дос'=name):",
+      "choice_c": "def greet(name='Дос'):",
+      "choice_d": "greet(name: 'Дос')",
+      "correct_answer": "C",
+      "explanation": "Параметрде = арқылы default мән беріледі."
+    },
+    {
+      "order": 8,
+      "text": "return жоқ функция әдепкіде не қайтарады?",
+      "choice_a": "0",
+      "choice_b": "False",
+      "choice_c": "Бос жол",
+      "choice_d": "None",
+      "correct_answer": "D",
+      "explanation": "Функция return қолданбаса, None қайтарады."
+    },
+    {
+      "order": 9,
+      "text": "def add(a, b): return a + b. add(2, 3) нәтижесі қандай?",
+      "choice_a": "5",
+      "choice_b": "23",
+      "choice_c": "6",
+      "choice_d": "Қате",
+      "correct_answer": "A",
+      "explanation": "Екі сан қосылып, 5 қайтарылады."
+    },
+    {
+      "order": 10,
+      "text": "Кілт сөздік аргумент қалай беріледі?",
+      "choice_a": "greet(name:'Ayan')",
+      "choice_b": "greet(name='Ayan')",
+      "choice_c": "greet('Ayan'=name)",
+      "choice_d": "greet => name",
+      "correct_answer": "B",
+      "explanation": "Атау=мән синтаксисі keyword argument жасайды."
+    },
+    {
+      "order": 11,
+      "text": "Функция ішіндегі жергілікті айнымалы қайда көрінеді?",
+      "choice_a": "Барлық файлда автоматты",
+      "choice_b": "Тек браузерде",
+      "choice_c": "Әдетте сол функцияның ішінде",
+      "choice_d": "Басқа компьютерде",
+      "correct_answer": "C",
+      "explanation": "Local айнымалының қолжетімділігі функция аясымен шектеледі."
+    },
+    {
+      "order": 12,
+      "text": "Функциядан екі мәнді бірге қайтаруға бола ма?",
+      "choice_a": "Жоқ",
+      "choice_b": "Тек list арқылы міндетті",
+      "choice_c": "Тек print арқылы",
+      "choice_d": "Иә, мысалы return x, y",
+      "correct_answer": "D",
+      "explanation": "Үтірмен берілген мәндер tuple ретінде қайтады."
+    },
+    {
+      "order": 13,
+      "text": "Функцияның құжаттамалық жолы қалай аталады?",
+      "choice_a": "docstring",
+      "choice_b": "commentblock",
+      "choice_c": "manualstring",
+      "choice_d": "helptext",
+      "correct_answer": "A",
+      "explanation": "Функция денесінің басындағы үш тырнақшалы мәтін docstring болады."
+    },
+    {
+      "order": 14,
+      "text": "lambda не үшін қолданылады?",
+      "choice_a": "Класс жариялау",
+      "choice_b": "Қысқа атаусыз функция өрнегін жасау",
+      "choice_c": "Файл оқу",
+      "choice_d": "Циклден шығу",
+      "correct_answer": "B",
+      "explanation": "lambda қысқа бір өрнекті функция жасайды."
+    },
+    {
+      "order": 15,
+      "text": "map() функциясы не істейді?",
+      "choice_a": "Тізімді автоматты сұрыптайды",
+      "choice_b": "Файлды ашады",
+      "choice_c": "Функцияны iterable элементтеріне қолданады",
+      "choice_d": "Айнымалыны жояды",
+      "correct_answer": "C",
+      "explanation": "map функциясы әр элементке берілген функцияны қолданады."
+    },
+    {
+      "order": 16,
+      "text": "Функцияны қайта қолданудың пайдасы қандай?",
+      "choice_a": "Компьютерді ауыстырады",
+      "choice_b": "Кодты автоматты аударма етеді",
+      "choice_c": "Интернетті тездетеді",
+      "choice_d": "Код қайталануын азайтады және құрылымды жақсартады",
+      "correct_answer": "D",
+      "explanation": "Функциялар логиканы бөліп, қайта пайдалануға көмектеседі."
+    },
+    {
+      "order": 17,
+      "text": "Рекурсия дегеніміз не?",
+      "choice_a": "Функцияның өзін шақыруы",
+      "choice_b": "Циклдің міндетті түрде шексіз жүруі",
+      "choice_c": "Модуль импорттау",
+      "choice_d": "Мәтінді кері аудару",
+      "correct_answer": "A",
+      "explanation": "Рекурсивті функция есепті өзін қайта шақыру арқылы шешеді."
+    },
+    {
+      "order": 18,
+      "text": "Рекурсивті функцияға не қажет?",
+      "choice_a": "Тек print",
+      "choice_b": "Тоқтау шарты (base case)",
+      "choice_c": "Міндетті global",
+      "choice_d": "Міндетті while True",
+      "correct_answer": "B",
+      "explanation": "Тоқтау шарты болмаса рекурсия шексіз жалғасуы мүмкін."
+    },
+    {
+      "order": 19,
+      "text": "Функция аргументінің саны сәйкес келмесе не болуы мүмкін?",
+      "choice_a": "IndexError",
+      "choice_b": "KeyError",
+      "choice_c": "TypeError",
+      "choice_d": "ImportError",
+      "correct_answer": "C",
+      "explanation": "Міндетті параметр жетіспесе не артық позициялық аргумент берілсе TypeError болуы мүмкін."
+    },
+    {
+      "order": 20,
+      "text": "Функцияны тестілеудің жақсы тәсілі қайсы?",
+      "choice_a": "Файл атын өзгерту",
+      "choice_b": "Тек кодты оқу",
+      "choice_c": "Компьютерді өшіру",
+      "choice_d": "Әртүрлі кіріс мәндермен шақырып, нәтижесін тексеру",
+      "correct_answer": "D",
+      "explanation": "Қалыпты және шеткі жағдайларды тексеру функция дұрыстығын бағалайды."
+    }
+  ],
+  "modules": [
+    {
+      "order": 1,
+      "text": "Python модулі дегеніміз не?",
+      "choice_a": "Python коды бар файл",
+      "choice_b": "Тек компьютер құрылғысы",
+      "choice_c": "Сурет форматы",
+      "choice_d": "Деректер базасының жолы",
+      "correct_answer": "A",
+      "explanation": "Модуль — қайта қолданылатын кодты сақтайтын Python файлы."
+    },
+    {
+      "order": 2,
+      "text": "Модульді қосатын кілт сөз қайсы?",
+      "choice_a": "include",
+      "choice_b": "import",
+      "choice_c": "using",
+      "choice_d": "load",
+      "correct_answer": "B",
+      "explanation": "import модульді ағымдағы бағдарламаға қосады."
+    },
+    {
+      "order": 3,
+      "text": "math модулін қосу үлгісі қайсы?",
+      "choice_a": "use math",
+      "choice_b": "math include",
+      "choice_c": "import math",
+      "choice_d": "from math install",
+      "correct_answer": "C",
+      "explanation": "import math стандартты math модулін жүктейді."
+    },
+    {
+      "order": 4,
+      "text": "math.sqrt(16) нәтижесі қандай?",
+      "choice_a": "8",
+      "choice_b": "16",
+      "choice_c": "2",
+      "choice_d": "4.0",
+      "correct_answer": "D",
+      "explanation": "sqrt квадрат түбірді есептейді."
+    },
+    {
+      "order": 5,
+      "text": "from math import pi не істейді?",
+      "choice_a": "math модулінен pi атауын тікелей импорттайды",
+      "choice_b": "math модулін жояды",
+      "choice_c": "pi санын екі еселейді",
+      "choice_d": "Файл жасайды",
+      "correct_answer": "A",
+      "explanation": "from ... import нақты атауды импорттайды."
+    },
+    {
+      "order": 6,
+      "text": "Модульге қысқа ат беру үшін не қолданамыз?",
+      "choice_a": "is",
+      "choice_b": "as",
+      "choice_c": "alias()",
+      "choice_d": "short",
+      "correct_answer": "B",
+      "explanation": "import numpy as np сияқты бүркеншік атау беріледі."
+    },
+    {
+      "order": 7,
+      "text": "Кездейсоқ сандармен жұмыс істейтін стандартты модуль қайсы?",
+      "choice_a": "math",
+      "choice_b": "pathlib",
+      "choice_c": "random",
+      "choice_d": "json",
+      "correct_answer": "C",
+      "explanation": "random кездейсоқ таңдау және сан генерациясы үшін қолданылады."
+    },
+    {
+      "order": 8,
+      "text": "random.randint(1, 6) қандай мән береді?",
+      "choice_a": "Тек 1",
+      "choice_b": "1 мен 6 арасындағы float",
+      "choice_c": "Әрқашан 6",
+      "choice_d": "1 мен 6 аралығындағы бүтін сан, шекаралары қоса",
+      "correct_answer": "D",
+      "explanation": "randint(a, b) екі шекараны да қамтиды."
+    },
+    {
+      "order": 9,
+      "text": "Күн мен уақытпен жұмыс істейтін модуль қайсы?",
+      "choice_a": "datetime",
+      "choice_b": "calendar_only",
+      "choice_c": "timefile",
+      "choice_d": "datepy",
+      "correct_answer": "A",
+      "explanation": "datetime күн мен уақыт объектілерін береді."
+    },
+    {
+      "order": 10,
+      "text": "Стандартты кітапхана дегеніміз не?",
+      "choice_a": "Тек сыртқы ақылы бағдарлама",
+      "choice_b": "Python-мен бірге келетін модульдер жиынтығы",
+      "choice_c": "Компьютердің драйвері",
+      "choice_d": "Бір ғана функция",
+      "correct_answer": "B",
+      "explanation": "Стандартты кітапханада көптеген дайын модульдер бар."
+    },
+    {
+      "order": 11,
+      "text": "pip не үшін қолданылады?",
+      "choice_a": "Python кодын экранға шығару",
+      "choice_b": "Файлды ашу",
+      "choice_c": "Python пакеттерін орнату және басқару",
+      "choice_d": "Жүйені өшіру",
+      "correct_answer": "C",
+      "explanation": "pip — Python пакеттерін орнататын құрал."
+    },
+    {
+      "order": 12,
+      "text": "Сыртқы пакет орнату командасының үлгісі қайсы?",
+      "choice_a": "python add requests",
+      "choice_b": "import pip requests",
+      "choice_c": "pip run requests.py",
+      "choice_d": "python -m pip install requests",
+      "correct_answer": "D",
+      "explanation": "pip install пакет атауы пакетті орнатады."
+    },
+    {
+      "order": 13,
+      "text": "Модульдегі барлық жария атауларды көрудің қарапайым тәсілі қайсы?",
+      "choice_a": "dir(module)",
+      "choice_b": "show(module)",
+      "choice_c": "listmodule()",
+      "choice_d": "module.names()",
+      "correct_answer": "A",
+      "explanation": "dir() объектінің атрибуттары мен атауларын көрсетеді."
+    },
+    {
+      "order": 14,
+      "text": "__name__ == '__main__' шарты нені анықтайды?",
+      "choice_a": "Файл міндетті импортталғанын",
+      "choice_b": "Файл тікелей іске қосылғанын",
+      "choice_c": "Python жаңартылғанын",
+      "choice_d": "Модуль бос екенін",
+      "correct_answer": "B",
+      "explanation": "Тікелей іске қосылған модульде __name__ мәні __main__ болады."
+    },
+    {
+      "order": 15,
+      "text": "Модульді импорттағанда оның коды орындала ма?",
+      "choice_a": "Жоқ, ештеңе орындалмайды",
+      "choice_b": "Тек комментарий орындалады",
+      "choice_c": "Иә, жоғарғы деңгейдегі код орындалады",
+      "choice_d": "Тек соңғы функция",
+      "correct_answer": "C",
+      "explanation": "Импорт кезінде модульдің top-level нұсқаулары орындалады."
+    },
+    {
+      "order": 16,
+      "text": "Жоба ішіндегі өз файлыңды модуль ретінде қолдануға бола ма?",
+      "choice_a": "Жоқ",
+      "choice_b": "Тек .txt болса",
+      "choice_c": "Тек интернет арқылы",
+      "choice_d": "Иә, дұрыс импорт жолымен",
+      "correct_answer": "D",
+      "explanation": "Python файлдары пакет құрылымына сай импорттала алады."
+    },
+    {
+      "order": 17,
+      "text": "import math as m кейін квадрат түбірді қалай шақырамыз?",
+      "choice_a": "m.sqrt(25)",
+      "choice_b": "math.sqrt(25) міндетті",
+      "choice_c": "sqrt.m(25)",
+      "choice_d": "m.import.sqrt(25)",
+      "correct_answer": "A",
+      "explanation": "as m модуль атауын m бүркеншік атына ауыстырды."
+    },
+    {
+      "order": 18,
+      "text": "Қайсысы Python стандартты модулі?",
+      "choice_a": "django",
+      "choice_b": "json",
+      "choice_c": "numpy",
+      "choice_d": "requests",
+      "correct_answer": "B",
+      "explanation": "json — стандартты кітапхананың JSON өңдеу модулі; қалғандары сыртқы пакеттер."
+    },
+    {
+      "order": 19,
+      "text": "Модуль қолданудың артықшылығы қандай?",
+      "choice_a": "Кодты міндетті қысқартады",
+      "choice_b": "Қателерді толық жояды",
+      "choice_c": "Кодты бөліктерге бөліп, қайта пайдалануға мүмкіндік береді",
+      "choice_d": "Интернетсіз іске қосылмайды",
+      "correct_answer": "C",
+      "explanation": "Модульдер бағдарламаның құрылымын және қайта қолданылуын жақсартады."
+    },
+    {
+      "order": 20,
+      "text": "Импорт қатесі көбіне қандай атаумен көрінеді?",
+      "choice_a": "IndexError",
+      "choice_b": "ZeroDivisionError",
+      "choice_c": "IndentationError",
+      "choice_d": "ModuleNotFoundError",
+      "correct_answer": "D",
+      "explanation": "Python модульді таба алмаса ModuleNotFoundError шығуы мүмкін."
+    }
+  ],
+  "files": [
+    {
+      "order": 1,
+      "text": "Python файл ашу үшін қандай функция қолданады?",
+      "choice_a": "open()",
+      "choice_b": "file()",
+      "choice_c": "readfile()",
+      "choice_d": "load()",
+      "correct_answer": "A",
+      "explanation": "open() файл объектісін ашады."
+    },
+    {
+      "order": 2,
+      "text": "Файлды тек оқу режимінде ашатын режим қайсы?",
+      "choice_a": "'w'",
+      "choice_b": "'r'",
+      "choice_c": "'a'",
+      "choice_d": "'x'",
+      "correct_answer": "B",
+      "explanation": "r — оқу режимі."
+    },
+    {
+      "order": 3,
+      "text": "'w' режимі файлды ашқанда не істейді?",
+      "choice_a": "Тек оқиды",
+      "choice_b": "Соңына қосады",
+      "choice_c": "Жазады және бұрынғы мазмұнын өшіруі мүмкін",
+      "choice_d": "Файлды тексеріп жабады",
+      "correct_answer": "C",
+      "explanation": "w жазу режимі файлды жаңадан жасайды немесе мазмұнын қысқартады."
+    },
+    {
+      "order": 4,
+      "text": "'a' режимі не үшін керек?",
+      "choice_a": "Файлды оқу үшін",
+      "choice_b": "Файлды міндетті жою үшін",
+      "choice_c": "Тек атауын өзгерту",
+      "choice_d": "Файл соңына дерек қосу үшін",
+      "correct_answer": "D",
+      "explanation": "a append режимі жазуды файл соңына жалғастырады."
+    },
+    {
+      "order": 5,
+      "text": "with open(...) as file құрылымының артықшылығы қандай?",
+      "choice_a": "Блок аяқталғанда файл автоматты жабылады",
+      "choice_b": "Файл ешқашан жабылмайды",
+      "choice_c": "Мазмұнды автоматты өшіреді",
+      "choice_d": "Интернетке жүктейді",
+      "correct_answer": "A",
+      "explanation": "Контекст менеджері файлды қауіпсіз жабады."
+    },
+    {
+      "order": 6,
+      "text": "read() әдісі не істейді?",
+      "choice_a": "Файлды жояды",
+      "choice_b": "Файл мазмұнын оқиды",
+      "choice_c": "Жаңа папка ашады",
+      "choice_d": "Тек бір әріпті жазады",
+      "correct_answer": "B",
+      "explanation": "read() файлдан мәтінді оқиды."
+    },
+    {
+      "order": 7,
+      "text": "readline() не қайтарады?",
+      "choice_a": "Барлық файлды міндетті",
+      "choice_b": "Файл көлемін",
+      "choice_c": "Келесі бір жолды",
+      "choice_d": "Жол санын",
+      "correct_answer": "C",
+      "explanation": "readline() бір жолды оқиды."
+    },
+    {
+      "order": 8,
+      "text": "write('Сәлем') әдісі не істейді?",
+      "choice_a": "Экранға міндетті шығарады",
+      "choice_b": "Файлды оқиды",
+      "choice_c": "Жолды сұрыптайды",
+      "choice_d": "Файлға мәтін жазады",
+      "correct_answer": "D",
+      "explanation": "write() ашық файлға берілген жолды жазады."
+    },
+    {
+      "order": 9,
+      "text": "Мәтіндік файлды UTF-8 кодтауымен ашу үлгісі қайсы?",
+      "choice_a": "open('a.txt', encoding='utf-8')",
+      "choice_b": "open('a.txt', utf8=True)",
+      "choice_c": "read('a.txt', codec=8)",
+      "choice_d": "file('a.txt', 'UTF')",
+      "correct_answer": "A",
+      "explanation": "encoding='utf-8' кодтаманы анық көрсетеді."
+    },
+    {
+      "order": 10,
+      "text": "Файлға 'w' режимінде жазғанда файл жоқ болса не болады?",
+      "choice_a": "FileNotFoundError міндетті",
+      "choice_b": "Файл жасалады",
+      "choice_c": "Бағдарлама тоқтайды",
+      "choice_d": "Файл аты өзгереді",
+      "correct_answer": "B",
+      "explanation": "w режимі файл жоқ болса жаңасын жасайды."
+    },
+    {
+      "order": 11,
+      "text": "Файлды 'r' режимінде ашып, файл жоқ болса не болуы мүмкін?",
+      "choice_a": "Файл автоматты жасалады",
+      "choice_b": "Бос файл жазылады",
+      "choice_c": "FileNotFoundError",
+      "choice_d": "Ештеңе істемейді",
+      "correct_answer": "C",
+      "explanation": "r режимі бар файлды күтеді."
+    },
+    {
+      "order": 12,
+      "text": "Файл объектісін қолмен жабатын әдіс қайсы?",
+      "choice_a": "stop()",
+      "choice_b": "end()",
+      "choice_c": "finish()",
+      "choice_d": "close()",
+      "correct_answer": "D",
+      "explanation": "close() файлды жабады."
+    },
+    {
+      "order": 13,
+      "text": "readlines() не қайтарады?",
+      "choice_a": "Жолдар тізімін",
+      "choice_b": "Бір ғана str",
+      "choice_c": "Бүтін сан",
+      "choice_d": "Кілт-мән dict",
+      "correct_answer": "A",
+      "explanation": "readlines() әр жолды list элементі ретінде береді."
+    },
+    {
+      "order": 14,
+      "text": "Файлды бинарлық режимде ашу үшін қандай әріп қосылады?",
+      "choice_a": "t",
+      "choice_b": "b",
+      "choice_c": "u",
+      "choice_d": "x",
+      "correct_answer": "B",
+      "explanation": "rb немесе wb сияқты режимдер бинарлық дерекпен жұмыс істейді."
+    },
+    {
+      "order": 15,
+      "text": "Файлға жазылған мәтінді кейін оқудың бір тәсілі қайсы?",
+      "choice_a": "Жабық файлға read() шақыру",
+      "choice_b": "Тек print() қолдану",
+      "choice_c": "Алдымен жазып, кейін 'r' режимінде қайта ашу",
+      "choice_d": "Модульді қайта атау",
+      "correct_answer": "C",
+      "explanation": "Жазу біткен соң файлды оқу режимінде ашуға болады."
+    },
+    {
+      "order": 16,
+      "text": "with open(..., 'a') кезінде жаңа мәтін әдетте қайда жазылады?",
+      "choice_a": "Файлдың басына",
+      "choice_b": "Файлдың ортасына кездейсоқ",
+      "choice_c": "Экранға ғана",
+      "choice_d": "Файлдың соңына",
+      "correct_answer": "D",
+      "explanation": "Append режимі бар мазмұнның соңына қосады."
+    },
+    {
+      "order": 17,
+      "text": "Файлмен жұмыс істегенде encoding неге маңызды?",
+      "choice_a": "Әртүрлі тіл таңбаларын дұрыс оқу/жазу үшін",
+      "choice_b": "Файл көлемін міндетті азайту үшін",
+      "choice_c": "Файлды парольдеу үшін",
+      "choice_d": "Интернетке қосылу үшін",
+      "correct_answer": "A",
+      "explanation": "UTF-8 қазақ әріптерін дұрыс өңдеуге көмектеседі."
+    },
+    {
+      "order": 18,
+      "text": "Файлдың ағымдағы орнын өзгертуге қандай әдістер көмектеседі?",
+      "choice_a": "push() және pop()",
+      "choice_b": "seek() және tell()",
+      "choice_c": "sort() және reverse()",
+      "choice_d": "add() және remove()",
+      "correct_answer": "B",
+      "explanation": "seek() орынды өзгертеді, tell() ағымдағы орынды береді."
+    },
+    {
+      "order": 19,
+      "text": "Файлды оқу мен жазу кезінде with блогынан шығу неге пайдалы?",
+      "choice_a": "Файл интернетке жіберіледі",
+      "choice_b": "Мәтін автоматты аударылады",
+      "choice_c": "Файл ресурсы автоматты босатылады",
+      "choice_d": "Деректер базасы өшеді",
+      "correct_answer": "C",
+      "explanation": "with файлдың жабылуын сенімді қамтамасыз етеді."
+    },
+    {
+      "order": 20,
+      "text": "Файл жолын операциялық жүйелер арасында сенімді құрастыруға не қолдануға болады?",
+      "choice_a": "print.path()",
+      "choice_b": "open.path_only()",
+      "choice_c": "string.path",
+      "choice_d": "pathlib.Path",
+      "correct_answer": "D",
+      "explanation": "pathlib платформаларға ыңғайлы жол объектілерін ұсынады."
+    }
+  ],
+  "exceptions": [
+    {
+      "order": 1,
+      "text": "Python-да қате жағдайларын өңдеуге арналған құрылым қайсы?",
+      "choice_a": "try/except",
+      "choice_b": "if/else ғана",
+      "choice_c": "for/in",
+      "choice_d": "class/def",
+      "correct_answer": "A",
+      "explanation": "try кодты сынайды, except тиісті қатені өңдейді."
+    },
+    {
+      "order": 2,
+      "text": "Қате болуы мүмкін код қай блокқа жазылады?",
+      "choice_a": "except",
+      "choice_b": "try",
+      "choice_c": "finally",
+      "choice_d": "else",
+      "correct_answer": "B",
+      "explanation": "try блогына тексерілетін нұсқаулар жазылады."
+    },
+    {
+      "order": 3,
+      "text": "Қате болғанда қай блок орындалуы мүмкін?",
+      "choice_a": "try",
+      "choice_b": "class",
+      "choice_c": "except",
+      "choice_d": "import",
+      "correct_answer": "C",
+      "explanation": "Сәйкес except қатені ұстап өңдейді."
+    },
+    {
+      "order": 4,
+      "text": "finally блогының ерекшелігі қандай?",
+      "choice_a": "Тек қате болса",
+      "choice_b": "Тек қате болмаса",
+      "choice_c": "Ешқашан орындалмайды",
+      "choice_d": "Қате болса да, болмаса да орындалады",
+      "correct_answer": "D",
+      "explanation": "finally тазалау сияқты әрекеттерге қолданылады."
+    },
+    {
+      "order": 5,
+      "text": "10 / 0 әрекеті қандай қате береді?",
+      "choice_a": "ZeroDivisionError",
+      "choice_b": "ValueError",
+      "choice_c": "NameError",
+      "choice_d": "IndexError",
+      "correct_answer": "A",
+      "explanation": "Нөлге бөлу ZeroDivisionError тудырады."
+    },
+    {
+      "order": 6,
+      "text": "int('abc') қандай қате береді?",
+      "choice_a": "KeyError",
+      "choice_b": "ValueError",
+      "choice_c": "TypeError",
+      "choice_d": "FileNotFoundError",
+      "correct_answer": "B",
+      "explanation": "Мәтін бар, бірақ ол жарамды бүтін сан емес."
+    },
+    {
+      "order": 7,
+      "text": "Тізімде жоқ индекске жүгінгенде қандай қате болуы мүмкін?",
+      "choice_a": "KeyError",
+      "choice_b": "ImportError",
+      "choice_c": "IndexError",
+      "choice_d": "SyntaxError",
+      "correct_answer": "C",
+      "explanation": "Индекс тізім шегінен шыққанда IndexError болады."
+    },
+    {
+      "order": 8,
+      "text": "Анықталмаған айнымалыны қолдану қандай қате береді?",
+      "choice_a": "ValueError",
+      "choice_b": "IndexError",
+      "choice_c": "EOFError",
+      "choice_d": "NameError",
+      "correct_answer": "D",
+      "explanation": "Атауы табылмаған идентификатор NameError туғызады."
+    },
+    {
+      "order": 9,
+      "text": "except ValueError as error жазуы не істейді?",
+      "choice_a": "ValueError қатесін ұстап, объектіні error атауына береді",
+      "choice_b": "Қатені қайта атайды ғана",
+      "choice_c": "Файл ашады",
+      "choice_d": "Қатені міндетті жасырады",
+      "correct_answer": "A",
+      "explanation": "as error арқылы қатенің объектісіне жүгінуге болады."
+    },
+    {
+      "order": 10,
+      "text": "Бір try блогына бірнеше except жазуға бола ма?",
+      "choice_a": "Жоқ",
+      "choice_b": "Иә",
+      "choice_c": "Тек екіден артық болса",
+      "choice_d": "Тек finally жоқ болса",
+      "correct_answer": "B",
+      "explanation": "Әртүрлі қателерді бөлек өңдеу үшін бірнеше except қолдануға болады."
+    },
+    {
+      "order": 11,
+      "text": "raise командасы не үшін қолданылады?",
+      "choice_a": "Циклді арттыру",
+      "choice_b": "Модульді қосу",
+      "choice_c": "Қатені әдейі көтеру үшін",
+      "choice_d": "Экранға шығару",
+      "correct_answer": "C",
+      "explanation": "raise өзіміз таңдаған exception-ды көтереді."
+    },
+    {
+      "order": 12,
+      "text": "Қайсысы дұрыс except құрылымы?",
+      "choice_a": "catch ZeroDivisionError:",
+      "choice_b": "error ZeroDivisionError:",
+      "choice_c": "except(ZeroDivisionError) then",
+      "choice_d": "except ZeroDivisionError:",
+      "correct_answer": "D",
+      "explanation": "Python except кілт сөзін қолданады."
+    },
+    {
+      "order": 13,
+      "text": "try блогында қате болмаса, else блогы орындала ма?",
+      "choice_a": "Иә",
+      "choice_b": "Жоқ",
+      "choice_c": "Тек finally-ден кейін емес",
+      "choice_d": "Тек ValueError болса",
+      "correct_answer": "A",
+      "explanation": "else тек try блогында exception болмағанда орындалады."
+    },
+    {
+      "order": 14,
+      "text": "Қатені тым жалпы Exception арқылы ұстау неге әрдайым жақсы емес?",
+      "choice_a": "Python оны қолдамайды",
+      "choice_b": "Күтпеген қателерді жасырып, ақауды табуды қиындатуы мүмкін",
+      "choice_c": "Ол тек сандарды ұстайды",
+      "choice_d": "Бағдарламаны тездетеді",
+      "correct_answer": "B",
+      "explanation": "Мүмкіндігінше нақты exception түрін ұстаған дұрыс."
+    },
+    {
+      "order": 15,
+      "text": "Файл жоқ кездегі open('missing.txt') оқуы қандай қатені беруі мүмкін?",
+      "choice_a": "ZeroDivisionError",
+      "choice_b": "KeyError",
+      "choice_c": "FileNotFoundError",
+      "choice_d": "AttributeError",
+      "correct_answer": "C",
+      "explanation": "Файл табылмаса FileNotFoundError туындайды."
+    },
+    {
+      "order": 16,
+      "text": "Қате туралы ақпаратты экранға шығару үшін не қолдануға болады?",
+      "choice_a": "error.print() міндетті",
+      "choice_b": "show_error(error)",
+      "choice_c": "raise print",
+      "choice_d": "print(error)",
+      "correct_answer": "D",
+      "explanation": "Ұсталған exception объектісін print арқылы көрсетуге болады."
+    },
+    {
+      "order": 17,
+      "text": "Ерекшеліктерді өңдеудің негізгі мақсаты қандай?",
+      "choice_a": "Бағдарламаның күтпеген жағдайға дұрыс жауап беруі",
+      "choice_b": "Барлық қатені автоматты жою",
+      "choice_c": "Кодты бояу",
+      "choice_d": "Интернетті жылдамдату",
+      "correct_answer": "A",
+      "explanation": "Exception handling бағдарламаға қателерді бақылап, қалпына келуге көмектеседі."
+    },
+    {
+      "order": 18,
+      "text": "Қай блокта ресурсты тазалау әрекетін жазуға болады?",
+      "choice_a": "elif",
+      "choice_b": "finally",
+      "choice_c": "for",
+      "choice_d": "lambda",
+      "correct_answer": "B",
+      "explanation": "finally қатеге қарамастан орындалып, жабу/тазалау үшін ыңғайлы."
+    },
+    {
+      "order": 19,
+      "text": "TypeError көбіне қай жағдайда болады?",
+      "choice_a": "Файл жоқ болғанда ғана",
+      "choice_b": "Индекс тым үлкен болғанда ғана",
+      "choice_c": "Операцияға сәйкес емес типтер берілгенде",
+      "choice_d": "Нөлге бөлгенде ғана",
+      "correct_answer": "C",
+      "explanation": "TypeError операция белгілі типтермен үйлеспегенде туындайды."
+    },
+    {
+      "order": 20,
+      "text": "Қатені өңдеу кезінде except блогында ештеңе істемеу үшін қандай нұсқау қолданылады?",
+      "choice_a": "skip",
+      "choice_b": "continue_error",
+      "choice_c": "empty",
+      "choice_d": "pass",
+      "correct_answer": "D",
+      "explanation": "pass бос блокқа арналған орынбасар нұсқау."
+    }
+  ],
+  "oop": [
+    {
+      "order": 1,
+      "text": "OOP қысқартуы нені білдіреді?",
+      "choice_a": "Объектіге бағытталған программалау",
+      "choice_b": "Онлайн орындау протоколы",
+      "choice_c": "Операциялық өңдеу пакеті",
+      "choice_d": "Объект орнату платформасы",
+      "correct_answer": "A",
+      "explanation": "OOP — object-oriented programming."
+    },
+    {
+      "order": 2,
+      "text": "Класс дегеніміз не?",
+      "choice_a": "Тек айнымалы мәні",
+      "choice_b": "Объектілерге арналған үлгі",
+      "choice_c": "Файл кеңейтімі",
+      "choice_d": "Цикл түрі",
+      "correct_answer": "B",
+      "explanation": "Класс объектілердің атрибуттары мен әдістерін сипаттайды."
+    },
+    {
+      "order": 3,
+      "text": "Класс негізінде жасалған нақты дана қалай аталады?",
+      "choice_a": "Модуль",
+      "choice_b": "Параметр",
+      "choice_c": "Объект",
+      "choice_d": "Итератор",
+      "correct_answer": "C",
+      "explanation": "Объект — класстың экземпляры."
+    },
+    {
+      "order": 4,
+      "text": "Python-да класс жариялау кілт сөзі қайсы?",
+      "choice_a": "object",
+      "choice_b": "struct",
+      "choice_c": "new",
+      "choice_d": "class",
+      "correct_answer": "D",
+      "explanation": "class кілт сөзі жаңа класс анықтайды."
+    },
+    {
+      "order": 5,
+      "text": "__init__ әдісі қашан шақырылады?",
+      "choice_a": "Объект жасалған кезде",
+      "choice_b": "Модуль импортталғанда ғана",
+      "choice_c": "Объект жойылғанда",
+      "choice_d": "Әр print кезінде",
+      "correct_answer": "A",
+      "explanation": "__init__ жаңа экземплярдың бастапқы күйін орнатады."
+    },
+    {
+      "order": 6,
+      "text": "Әдістің бірінші параметрі әдетте қалай аталады?",
+      "choice_a": "this必",
+      "choice_b": "self",
+      "choice_c": "object",
+      "choice_d": "cls_only",
+      "correct_answer": "B",
+      "explanation": "self ағымдағы экземплярға сілтеме жасайтын дәстүрлі атау."
+    },
+    {
+      "order": 7,
+      "text": "Класс атрибуты дегеніміз не?",
+      "choice_a": "Тек функция параметрі",
+      "choice_b": "Файл ішіндегі комментарий",
+      "choice_c": "Классқа немесе оның объектілеріне қатысты сақталатын дерек",
+      "choice_d": "Цикл санағышы ғана",
+      "correct_answer": "C",
+      "explanation": "Атрибут объектінің немесе класстың күйін сақтайды."
+    },
+    {
+      "order": 8,
+      "text": "Объект әдісін қалай шақырамыз?",
+      "choice_a": "method.obj",
+      "choice_b": "call obj method",
+      "choice_c": "obj->method",
+      "choice_d": "obj.method()",
+      "correct_answer": "D",
+      "explanation": "Нүкте арқылы объектінің әдісіне қол жеткіземіз."
+    },
+    {
+      "order": 9,
+      "text": "Мұрагерлік (inheritance) не береді?",
+      "choice_a": "Бір класс басқа кластың қасиеттері мен әдістерін иелене алады",
+      "choice_b": "Файлдың көшірмесін жасайды",
+      "choice_c": "Кодты міндетті жояды",
+      "choice_d": "Санды мәтінге айналдырады",
+      "correct_answer": "A",
+      "explanation": "Мұрагерлік кодты қайта қолдануға мүмкіндік береді."
+    },
+    {
+      "order": 10,
+      "text": "Базалық класс әдісін мұрагер класс ішінде шақыруға не көмектеседі?",
+      "choice_a": "parent()",
+      "choice_b": "super()",
+      "choice_c": "base_call()",
+      "choice_d": "inherit()",
+      "correct_answer": "B",
+      "explanation": "super() ата-аналық кластың әдістеріне жүгінуге көмектеседі."
+    },
+    {
+      "order": 11,
+      "text": "Полиморфизм дегеніміз не?",
+      "choice_a": "Бір объектіні екі рет өшіру",
+      "choice_b": "Тек бір класс болуы",
+      "choice_c": "Бір интерфейстің әртүрлі объектілерде әртүрлі орындалуы",
+      "choice_d": "Файл түрін өзгерту",
+      "correct_answer": "C",
+      "explanation": "Полиморфизм ортақ интерфейсті түрлі типте іске асыруды білдіреді."
+    },
+    {
+      "order": 12,
+      "text": "Инкапсуляцияның мақсаты қандай?",
+      "choice_a": "Барлық атрибутты жария ету",
+      "choice_b": "Кодты тек бір жолға жазу",
+      "choice_c": "Циклді тоқтату",
+      "choice_d": "Деректер мен әрекеттерді бір құрылымға біріктіріп, қолжетімділікті басқару",
+      "correct_answer": "D",
+      "explanation": "Инкапсуляция объектінің ішкі күйін ұйымдастыруға көмектеседі."
+    },
+    {
+      "order": 13,
+      "text": "Объект атрибутына қалай жүгінеміз?",
+      "choice_a": "obj.name",
+      "choice_b": "obj[name] міндетті",
+      "choice_c": "name.obj()",
+      "choice_d": "obj->name",
+      "correct_answer": "A",
+      "explanation": "Нүктелік синтаксис объект атрибутына қол жеткізеді."
+    },
+    {
+      "order": 14,
+      "text": "Класс ішінде анықталған функция қалай аталады?",
+      "choice_a": "Модуль",
+      "choice_b": "Әдіс",
+      "choice_c": "Пакет",
+      "choice_d": "Кортеж",
+      "correct_answer": "B",
+      "explanation": "Класс денесіндегі функция әдіс деп аталады."
+    },
+    {
+      "order": 15,
+      "text": "isinstance(obj, MyClass) не тексереді?",
+      "choice_a": "obj тізім бе екенін",
+      "choice_b": "Класс файлы бар ма екенін",
+      "choice_c": "obj MyClass класының экземпляры ма екенін",
+      "choice_d": "Әдіс шақырылды ма екенін",
+      "correct_answer": "C",
+      "explanation": "isinstance объектінің берілген типке қатысын тексереді."
+    },
+    {
+      "order": 16,
+      "text": "__str__ әдісі не үшін қолданылады?",
+      "choice_a": "Объектіні сұрыптау",
+      "choice_b": "Класс жою",
+      "choice_c": "Санды көбейту",
+      "choice_d": "Объектінің адамға түсінікті мәтіндік көрінісін беру",
+      "correct_answer": "D",
+      "explanation": "__str__ print() кезінде көрсетілетін мәтіндік көрініске әсер етеді."
+    },
+    {
+      "order": 17,
+      "text": "Бір класстан бірнеше объект жасауға бола ма?",
+      "choice_a": "Иә",
+      "choice_b": "Жоқ, бір ғана объект",
+      "choice_c": "Тек екі объект",
+      "choice_d": "Тек мұрагерлік болса",
+      "correct_answer": "A",
+      "explanation": "Класс үлгісінен қалағанша экземпляр жасауға болады."
+    },
+    {
+      "order": 18,
+      "text": "Класс айнымалысы мен экземпляр айнымалысының айырмасы қандай?",
+      "choice_a": "Екеуі әрқашан бірдей",
+      "choice_b": "Класс айнымалысы ортақ болуы мүмкін, экземпляр айнымалысы нақты объектіге тиесілі",
+      "choice_c": "Экземпляр айнымалысы тек функцияда",
+      "choice_d": "Класс айнымалысы болмайды",
+      "correct_answer": "B",
+      "explanation": "Класс атрибуты экземплярлар арасында ортақ, ал self арқылы тағайындалғаны нақты объектіде сақталады."
+    },
+    {
+      "order": 19,
+      "text": "Мұрагер класс анықтамасының мысалы қайсы?",
+      "choice_a": "class Dog inherits Animal:",
+      "choice_b": "Dog extends Animal:",
+      "choice_c": "class Dog(Animal):",
+      "choice_d": "def Dog(Animal):",
+      "correct_answer": "C",
+      "explanation": "Класс ата-анасын жақша ішінде көрсетеді."
+    },
+    {
+      "order": 20,
+      "text": "OOP қай кезде пайдалы болуы мүмкін?",
+      "choice_a": "Тек бір print командасында",
+      "choice_b": "Тек комментарий жазғанда",
+      "choice_c": "Тек математикалық қосуда",
+      "choice_d": "Бағдарламада өзара байланысты дерек пен әрекеттерді модельдегенде",
+      "correct_answer": "D",
+      "explanation": "OOP күрделі жүйені объектілерге бөліп ұйымдастыруға көмектеседі."
+    }
+  ],
+  "projects": [
+    {
+      "order": 1,
+      "text": "Қарапайым калькулятор үшін қандай амалдарды іске асыруға болады?",
+      "choice_a": "Қосу, азайту, көбейту, бөлу",
+      "choice_b": "Тек мәтін шығару",
+      "choice_c": "Тек файл атауын өзгерту",
+      "choice_d": "Тек сурет салу",
+      "correct_answer": "A",
+      "explanation": "Калькулятор негізгі арифметикалық амалдарды орындайды."
+    },
+    {
+      "order": 2,
+      "text": "Сан табу ойынында кездейсоқ сан алу үшін қай модуль пайдалы?",
+      "choice_a": "math тек",
+      "choice_b": "random",
+      "choice_c": "pathlib",
+      "choice_d": "json",
+      "correct_answer": "B",
+      "explanation": "random.randint жасырын сан таңдауға көмектеседі."
+    },
+    {
+      "order": 3,
+      "text": "Викторина жобасында сұрақтар мен жауаптарды сақтау үшін қай құрылым ыңғайлы?",
+      "choice_a": "Тек int",
+      "choice_b": "Тек bool",
+      "choice_c": "Тізім немесе сөздік",
+      "choice_d": "Тек файл кеңейтімі",
+      "correct_answer": "C",
+      "explanation": "Сұрақтарды list/dict ішінде құрылымды түрде сақтауға болады."
+    },
+    {
+      "order": 4,
+      "text": "Шығын есебі жобасында сомаларды қосу үшін не қолданамыз?",
+      "choice_a": "strip()",
+      "choice_b": "import only",
+      "choice_c": "break",
+      "choice_d": "sum() немесе цикл",
+      "correct_answer": "D",
+      "explanation": "sum() сандық мәндер тізімінің қосындысын есептейді."
+    },
+    {
+      "order": 5,
+      "text": "Жобаны бастамас бұрын талаптарды анықтау неге керек?",
+      "choice_a": "Бағдарлама не істеуі керегін түсіну үшін",
+      "choice_b": "Кодты ұзартып жазу үшін",
+      "choice_c": "Қателерді әдейі қосу үшін",
+      "choice_d": "Тек түс таңдау үшін",
+      "correct_answer": "A",
+      "explanation": "Талаптар мақсат пен қажетті функцияларды нақтылайды."
+    },
+    {
+      "order": 6,
+      "text": "Калькуляторда нөлге бөлу жағдайын қалай өңдеген дұрыс?",
+      "choice_a": "Нөлді 1 деп қабылдау",
+      "choice_b": "Бөлгіш 0 екенін тексеру немесе ZeroDivisionError ұстау",
+      "choice_c": "Қатені елемеу",
+      "choice_d": "Компьютерді қайта қосу",
+      "correct_answer": "B",
+      "explanation": "Нөлге бөлуге болмайды, оны алдын ала тексеру керек."
+    },
+    {
+      "order": 7,
+      "text": "Пайдаланушы мәзірін қайталатып көрсету үшін не қолдануға болады?",
+      "choice_a": "class қана",
+      "choice_b": "import ғана",
+      "choice_c": "while циклі",
+      "choice_d": "tuple қана",
+      "correct_answer": "C",
+      "explanation": "while пайдаланушы шығуды таңдағанша мәзірді қайталатады."
+    },
+    {
+      "order": 8,
+      "text": "Жобада қайталанатын әрекеттерді бөлек ұйымдастыруға не көмектеседі?",
+      "choice_a": "Комментарийлер ғана",
+      "choice_b": "Көп бос орын",
+      "choice_c": "Файл атауын өзгерту",
+      "choice_d": "Функциялар",
+      "correct_answer": "D",
+      "explanation": "Функциялар бір әрекетті қайта пайдалануға мүмкіндік береді."
+    },
+    {
+      "order": 9,
+      "text": "Тапсырманы орындағанын белгілеуге қандай тип ыңғайлы?",
+      "choice_a": "bool",
+      "choice_b": "float",
+      "choice_c": "str",
+      "choice_d": "bytes",
+      "correct_answer": "A",
+      "explanation": "True/False мәні орындалды/орындалмады белгісіне сәйкес."
+    },
+    {
+      "order": 10,
+      "text": "Оқушының ұпайын жинау үшін қандай айнымалы қолдануға болады?",
+      "choice_a": "score == 0",
+      "choice_b": "score = 0",
+      "choice_c": "score: 0",
+      "choice_d": "0 = score",
+      "correct_answer": "B",
+      "explanation": "score айнымалысына бастапқы 0 мәнін беріп, дұрыс жауапта арттырамыз."
+    },
+    {
+      "order": 11,
+      "text": "Жобада енгізілген деректі тексеру не үшін маңызды?",
+      "choice_a": "Экран түсін өзгерту үшін",
+      "choice_b": "Кодты міндетті қысқарту үшін",
+      "choice_c": "Қате немесе жарамсыз енгізуді өңдеу үшін",
+      "choice_d": "Модульді өшіру үшін",
+      "correct_answer": "C",
+      "explanation": "Input validation бағдарлама сенімділігін арттырады."
+    },
+    {
+      "order": 12,
+      "text": "Кодтағы қатені іздеу процесі қалай аталады?",
+      "choice_a": "Packaging",
+      "choice_b": "Styling",
+      "choice_c": "Downloading",
+      "choice_d": "Debugging",
+      "correct_answer": "D",
+      "explanation": "Debugging — қателерді табу және түзету."
+    },
+    {
+      "order": 13,
+      "text": "Жобаны шағын бөліктерге бөлу қандай артықшылық береді?",
+      "choice_a": "Әр бөлікті бөлек жазып, тексеру жеңілдейді",
+      "choice_b": "Бағдарлама автоматты мінсіз болады",
+      "choice_c": "Тест қажет болмайды",
+      "choice_d": "Код іске қосылмайды",
+      "correct_answer": "A",
+      "explanation": "Модульдік тәсіл күрделі жұмысты басқаруды жеңілдетеді."
+    },
+    {
+      "order": 14,
+      "text": "Сан табу ойынында қолданушының болжамын жасырын санмен салыстыруға не керек?",
+      "choice_a": "Тек import",
+      "choice_b": "if және салыстыру операторлары",
+      "choice_c": "Тек print",
+      "choice_d": "Тек комментарий",
+      "correct_answer": "B",
+      "explanation": "Болжамның үлкен, кіші немесе тең екенін шартпен анықтаймыз."
+    },
+    {
+      "order": 15,
+      "text": "Жобаны аяқтағаннан кейін қандай әрекет дұрыс?",
+      "choice_a": "Кодты тексермей жариялау",
+      "choice_b": "Барлық файлды жою",
+      "choice_c": "Әртүрлі жағдайларда тестілеу",
+      "choice_d": "Құпиясөзді кодқа жазу",
+      "correct_answer": "C",
+      "explanation": "Қалыпты және шеткі жағдайларды сынау ақауларды табады."
+    },
+    {
+      "order": 16,
+      "text": "Қолданушыға нұсқаулық көрсету үшін не пайдалануға болады?",
+      "choice_a": "Тек pass",
+      "choice_b": "Тек break",
+      "choice_c": "Тек lambda",
+      "choice_d": "print() және түсінікті мәтін",
+      "correct_answer": "D",
+      "explanation": "print() мәзір мен нұсқаулықты консольге шығара алады."
+    },
+    {
+      "order": 17,
+      "text": "Шығындар тізімінен ең үлкен шығынды табуға қай функция көмектеседі?",
+      "choice_a": "max()",
+      "choice_b": "min()",
+      "choice_c": "len()",
+      "choice_d": "abs()",
+      "correct_answer": "A",
+      "explanation": "max() iterable ішіндегі ең үлкен мәнді қайтарады."
+    },
+    {
+      "order": 18,
+      "text": "Бір жобаның деректерін келесі іске қосқанда сақтау үшін не қолдануға болады?",
+      "choice_a": "Тек жергілікті айнымалы",
+      "choice_b": "Файлға жазу және кейін оқу",
+      "choice_c": "Тек print",
+      "choice_d": "Тек цикл",
+      "correct_answer": "B",
+      "explanation": "Файлға сақтау бағдарлама аяқталған соң деректі сақтап қалады."
+    },
+    {
+      "order": 19,
+      "text": "Тест сұрақтарының дұрыс жауаптарын тексеруге қандай шарт керек?",
+      "choice_a": "Сұрақты бас әріпке айналдыру",
+      "choice_b": "Тізімді өшіру",
+      "choice_c": "Таңдалған жауапты дұрыс жауаппен салыстыру",
+      "choice_d": "Файлды жабу",
+      "correct_answer": "C",
+      "explanation": "selected == correct сияқты салыстыру ұпайды есептейді."
+    },
+    {
+      "order": 20,
+      "text": "Дайын Python жобасын басқа адамға беру үшін не қосқан дұрыс?",
+      "choice_a": "Тек скриншот",
+      "choice_b": "Тек компьютер атауы",
+      "choice_c": "Құпиясөздер тізімі",
+      "choice_d": "Іске қосу нұсқаулығы және қажетті файлдар",
+      "correct_answer": "D",
+      "explanation": "README және тәуелділіктерді көрсету жобаны іске қосуды жеңілдетеді."
+    }
+  ]
+}

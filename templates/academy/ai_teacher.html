@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block title %}AI мұғалім — Python Academy{% endblock %}
+{% block content %}
+<section class="lesson-header"><span class="eyebrow">ЖАСАНДЫ ИНТЕЛЛЕКТ КӨМЕКШІСІ</span><h1>AI Python мұғалім</h1><p>Python туралы сұрағыңды жаз. AI тақырыпты қазақ тілінде түсіндіруге көмектеседі.</p></section>
+<div class="panel ai-panel"><form method="post">{% csrf_token %}<label for="question">Сұрағың</label><textarea id="question" name="question" rows="4" maxlength="2000" placeholder="Мысалы: for циклі қалай жұмыс істейді?">{{ question }}</textarea><button class="button button-primary" type="submit">Жауап алу</button></form>
+{% if error %}<div class="notice notice-error">{{ error }}</div>{% endif %}{% if answer %}<div class="ai-answer"><h2>AI жауабы</h2><div class="prose">{{ answer|linebreaks }}</div></div>{% endif %}
+<p class="small-note">Бұл нұсқа жергілікті Ollama бағдарламасына қосылады. AI-ды пайдалану үшін Ollama компьютерде іске қосылып тұруы керек.</p></div>
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block title %}{{ topic.title }} — тест{% endblock %}
+{% block content %}
+<div class="breadcrumbs"><a href="{% url 'home' %}">Сабақтар</a> / <a href="{% url 'topic_detail' topic.slug %}">{{ topic.title }}</a> / Тест</div>
+<section class="lesson-header"><span class="eyebrow">БІЛІМІҢДІ ТЕКСЕР</span><h1>{{ topic.title }} — тест</h1><p>20 сұрақ. Әр дұрыс жауапқа 1 ұпай. 14 немесе одан көп ұпай жинасаң, тақырып аяқталды деп белгіленеді.</p></section>
+{% if not_enough %}
+<div class="panel"><h2>Тест әлі дайын емес</h2><p>Бұл тақырыпқа әзірге {{ question_count }} сұрақ енгізілген. Тестті іске қосу үшін әкімшілік панельге кемінде 20 сұрақ қосу керек.</p><a class="button button-primary" href="{% url 'topic_detail' topic.slug %}">Сабаққа қайту</a></div>
+{% else %}
+<form method="post" class="quiz-form">{% csrf_token %}
+  {% for question in questions %}<section class="panel question-card"><div class="question-number">СҰРАҚ {{ forloop.counter }} / 20</div><h3>{{ question.text }}</h3><div class="answer-list">
+    <label><input type="radio" name="q_{{ question.id }}" value="A" required><span>A. {{ question.choice_a }}</span></label>
+    <label><input type="radio" name="q_{{ question.id }}" value="B"><span>B. {{ question.choice_b }}</span></label>
+    <label><input type="radio" name="q_{{ question.id }}" value="C"><span>C. {{ question.choice_c }}</span></label>
+    <label><input type="radio" name="q_{{ question.id }}" value="D"><span>D. {{ question.choice_d }}</span></label>
+  </div></section>{% endfor %}
+  <button class="button button-primary" type="submit">Тестті аяқтау</button>
+</form>
+{% endif %}
+{% endblock %}

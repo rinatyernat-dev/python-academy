@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Python код редакторы{% endblock %}
+{% block content %}
+<section class="lesson-header"><span class="eyebrow">ТӘЖІРИБЕ АЛАҢЫ</span><h1>Python код редакторы</h1><p>Браузер ішінде Python кодын жазып, нәтижесін көр. Код осы бетте Pyodide арқылы орындалады.</p></section>
+<div class="editor-layout panel"><div class="editor-top"><strong>main.py</strong><span id="runtime-status">Python ортасы жүктелуде...</span></div><textarea id="code-input" spellcheck="false">name = "Python Academy"
+print("Сәлем, " + name + "!")
+
+for number in range(1, 4):
+    print("Қадам:", number)</textarea><div class="editor-actions"><button id="run-code" class="button button-primary" type="button">▶ Кодты іске қосу</button><button id="clear-output" class="button button-secondary" type="button">Тазалау</button></div><h3>Нәтиже</h3><pre id="code-output" class="code-output-box">Нәтиже осында шығады...</pre><p class="small-note">Ескерту: бұл браузердегі оқу ортасы. Серверге Python коды жіберілмейді. Кейбір қосымша Python кітапханалары орнатылмаған болуы мүмкін.</p></div>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js"></script>
+<script src="{% static 'js/editor.js' %}"></script>
+{% endblock %}

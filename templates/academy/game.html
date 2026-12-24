@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Python 3D ойыны{% endblock %}
+{% block content %}
+<section class="lesson-header"><span class="eyebrow">ОЙЫН АРҚЫЛЫ ҮЙРЕН</span><h1>Python қазынасын жина!</h1><p>Көк кейіпкерді WASD немесе бағыттау пернелерімен қозғап, алтын шарды жина. Бұл — 3D қозғалысты үйрететін алғашқы ойын үлгісі.</p></section>
+<div class="game-panel panel"><div class="game-hud"><strong>Жиналған ұпай: <span id="game-score">0</span></strong><span>Қозғалыс: W A S D / ↑ ↓ ← →</span><button id="reset-game" class="button button-secondary" type="button">Қайта бастау</button></div><div id="game-stage"></div><p id="game-message" class="game-message">Алтын шарға жет!</p></div>
+<script type="module" src="{% static 'js/game.js' %}"></script>
+{% endblock %}

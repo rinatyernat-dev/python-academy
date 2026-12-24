@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block title %}Жеке кабинет — Python Academy{% endblock %}
+{% block content %}
+<section class="lesson-header"><span class="eyebrow">ОҚУШЫ КАБИНЕТІ</span><h1>Сәлем, {{ user.first_name|default:user.username }}!</h1><p>Оқу барысың мен тест нәтижелерің осында сақталады.</p></section>
+<div class="stats-grid"><div class="panel stat-card"><strong>{{ progress|length }}</strong><span>Аяқталған сабақ</span></div><div class="panel stat-card"><strong>{{ total_topics }}</strong><span>Барлық сабақ</span></div><div class="panel stat-card"><strong>{{ attempts|length }}</strong><span>Соңғы тест нәтижелері</span></div></div>
+<div class="panel"><h2>Аяқталған сабақтар</h2>{% for item in progress %}<p>✓ <a href="{% url 'topic_detail' item.topic.slug %}">{{ item.topic.title }}</a></p>{% empty %}<p>Әзірге аяқталған сабақ жоқ. Бірінші сабағыңды баста!</p>{% endfor %}</div>
+<div class="panel section-gap"><h2>Соңғы тесттер</h2>{% for attempt in attempts %}<div class="attempt-row"><span>{{ attempt.topic.title }}</span><strong>{{ attempt.score }}/{{ attempt.total }}</strong><small>{{ attempt.created_at|date:"d.m.Y H:i" }}</small></div>{% empty %}<p>Тест тапсырған соң нәтижелер осында көрінеді.</p>{% endfor %}</div>
+{% endblock %}

@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+{% block title %}Тест нәтижесі — Python Academy{% endblock %}
+{% block content %}
+<style>
+  .quiz-summary{max-width:760px;margin:24px auto 22px;text-align:center}
+  .quiz-summary h1{font-size:clamp(42px,7vw,68px);margin:8px 0}
+  .quiz-summary .result-track{max-width:520px;margin:20px auto}
+  .review-heading{margin:30px 0 14px}
+  .review-list{display:grid;gap:14px}
+  .review-card{padding:20px;border:1px solid #263454;border-radius:15px;background:linear-gradient(145deg,rgba(24,35,62,.96),rgba(17,26,48,.96))}
+  .review-card.correct{border-left:4px solid #65d995}
+  .review-card.incorrect{border-left:4px solid #ff7887}
+  .review-top{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+  .review-status{font-size:12px;font-weight:800;padding:5px 10px;border-radius:20px}
+  .review-status.correct{background:rgba(101,217,149,.13);color:#8ee3a1}
+  .review-status.incorrect{background:rgba(255,120,135,.13);color:#ffabb4}
+  .review-answer{margin:8px 0;color:#d5def5}
+  .review-answer strong{color:#edf2ff}
+  .review-explanation{margin:14px 0 0;padding:12px 14px;border-radius:10px;background:#0c1428;color:#cbd7f0}
+  .review-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:20px}
+  @media(max-width:560px){.review-card{padding:16px}}
+</style>
+<section class="panel quiz-summary">
+  <span class="eyebrow">ТЕСТ НӘТИЖЕСІ</span>
+  <h1>{{ score }} / {{ total }}</h1>
+  <p>{% if passed %}Керемет! Тесттен өттің, тақырып аяқталды деп белгіленді. Жеке кабинеттегі прогресің сақталды.{% else %}Жақсы талпыныс! Өту үшін кемінде 14 ұпай қажет. Қате жауаптарды қарап, сабақты қайталап, тестті қайта тапсыр.{% endif %}</p>
+  <div class="result-track"><span style="width:{{ percentage }}%"></span></div>
+  <p><strong>{{ percentage }}%</strong> дұрыс жауап</p>
+  <div class="review-actions">
+    <a class="button button-primary" href="{% url 'quiz' topic.slug %}">Тестті қайта тапсыру</a>
+    <a class="button button-secondary" href="{% url 'topic_detail' topic.slug %}">Сабаққа оралу</a>
+    <a class="button button-secondary" href="{% url 'dashboard' %}">Жеке кабинет</a>
+  </div>
+</section>
+
+<h2 class="review-heading">Жауаптарды тексеру</h2>
+<p class="small-note">Әр сұрақ бойынша сенің жауабың, дұрыс жауап және түсіндірме көрсетілген.</p>
+<div class="review-list">
+  {% for item in review_items %}
+    <article class="review-card {% if item.is_correct %}correct{% else %}incorrect{% endif %}">
+      <div class="review-top">
+        <strong>{{ item.number }}. {{ item.question }}</strong>
+        {% if item.is_correct %}<span class="review-status correct">Дұрыс жауап · +1 ұпай</span>{% else %}<span class="review-status incorrect">Қате жауап · 0 ұпай</span>{% endif %}
+      </div>
+      <p class="review-answer"><strong>Сенің жауабың:</strong> {% if item.selected %}{{ item.selected }}. {{ item.selected_label }}{% else %}Жауап берілмеген{% endif %}</p>
+      {% if not item.is_correct %}
+        <p class="review-answer"><strong>Дұрыс жауап:</strong> {{ item.correct_answer }}. {{ item.correct_label }}</p>
+      {% endif %}
+      <div class="review-explanation"><strong>Түсіндірме:</strong> {{ item.explanation }}</div>
+    </article>
+  {% empty %}
+    <div class="panel empty-state">Жауаптарды көрсету үшін дерек табылмады.</div>
+  {% endfor %}
+</div>
+{% endblock %}
